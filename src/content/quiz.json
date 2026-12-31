@@ -202,5 +202,29 @@
   "answer": 1,
   "why": "From 1951.",
   "section": "golden"
+ },
+ {
+  "q": "How many US airports have slot machines?",
+  "options": [
+   "None",
+   "Two",
+   "Nine",
+   "Every one in Nevada and New Jersey"
+  ],
+  "answer": 1,
+  "why": "Las Vegas and Reno.",
+  "section": "airport"
+ },
+ {
+  "q": "What did Pennsylvania's top court say skill games are?",
+  "options": [
+   "Arcade games",
+   "Slot machines",
+   "Lotteries",
+   "Vending machines"
+  ],
+  "answer": 1,
+  "why": "The vote was 4 to 2.",
+  "section": "skill"
  }
 ]

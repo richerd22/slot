@@ -78,5 +78,15 @@
   "q": "Is pachinko gambling?",
   "a": "In effect. Legally the parlor gives prizes, and a separate shop buys them.",
   "section": "pachinko"
+ },
+ {
+  "q": "Are skill games legal?",
+  "a": "It depends on the state. Pennsylvania's Supreme Court ruled in June 2026 that they're slot machines, and Virginia bans them.",
+  "section": "skill"
+ },
+ {
+  "q": "Which US airports have slot machines?",
+  "a": "Two: Las Vegas and Reno.",
+  "section": "airport"
  }
 ]

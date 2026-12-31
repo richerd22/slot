@@ -168,6 +168,13 @@
   "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
  },
  {
+  "date": "2022-10",
+  "label": "The billion-dollar airport",
+  "detail": "Las Vegas airport slots pass $1 billion.",
+  "era": "World",
+  "source_url": "https://www.reviewjournal.com/?p=2667631"
+ },
+ {
   "date": "2025-04-09",
   "label": "£5",
   "detail": "Great Britain caps online slots.",
@@ -187,5 +194,12 @@
   "detail": "The US helpline announces a new number.",
   "era": "Law",
   "source_url": "https://cdcgaming.com/national-council-on-problem-gambling-introduces-1-800-my-reset-as-helpline-number/"
+ },
+ {
+  "date": "2026-06-15",
+  "label": "Skill games",
+  "detail": "Pennsylvania's Supreme Court rules they're slot machines.",
+  "era": "Law",
+  "source_url": "https://www.spotlightpa.org/news/2026/06/skill-games-illegal-pennsylvania-supreme-court-ruling-capitol/"
  }
 ]

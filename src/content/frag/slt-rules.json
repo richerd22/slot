@@ -126,5 +126,21 @@
   "place": "United States",
   "detail": "Any machine.",
   "source_url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
+ },
+ {
+  "name": "Pennsylvania: skill games",
+  "year": "2026",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "The state Supreme Court ruled on June 15, 2026 that they are slot machines, and put its order on hold for 120 days.",
+  "source_url": "https://www.spotlightpa.org/news/2026/06/skill-games-illegal-pennsylvania-supreme-court-ruling-capitol/"
+ },
+ {
+  "name": "Virginia: skill games",
+  "year": "2023",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "Banned, with an exception for claw machines.",
+  "source_url": "https://www.axios.com/local/richmond/2023/11/16/viginia-gas-station-gambling-ban-machines"
  }
 ]

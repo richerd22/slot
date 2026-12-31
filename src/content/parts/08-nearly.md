@@ -18,4 +18,4 @@ It left the other kind alone. Near misses above and below the line, produced by 
 
 The researcher Kevin Harrigan worked one machine out. Going by the reels a player could see, you'd think it paid back somewhere between 192 and 486 percent. It really paid 85.6.[^slt-harrigan1]
 
-[Claw machines](https://claw.cold.fyi/odds/) have a near miss of their own, with gravity.
+[Claw machines](https://claw.cold.fyi/research/#do-near-misses-make-you-play-again) have a near miss of their own, with gravity.
