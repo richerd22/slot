@@ -8,6 +8,14 @@
   "source_url": "https://www.inventionandtech.com/content/slots-1"
  },
  {
+  "name": "US military bases",
+  "year": "1951",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "Not allowed at home. Still run overseas.",
+  "source_url": "https://www.military.com/daily-news/2024/06/06/gambling-addiction-democratic-congressman-wants-ban-slot-machines-military-bases.html"
+ },
+ {
   "name": "New South Wales",
   "year": "1956",
   "kind": "Where",
@@ -16,12 +24,52 @@
   "source_url": "https://startsat60.com/media/news/pokies-are-swallowing-2-million-an-hour-from-australians"
  },
  {
+  "name": "Tribal casinos, Class II",
+  "year": "1988",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "Bingo-based machines need no agreement with the state.",
+  "source_url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
   "name": "Nevada: near misses",
   "year": "1989",
   "kind": "Design",
   "place": "United States",
   "detail": "No choosing a near miss to show on the payline. Reel mapping is allowed.",
   "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+ },
+ {
+  "name": "Norway",
+  "year": "2007",
+  "kind": "Where",
+  "place": "Norway",
+  "detail": "All slot machines removed on July 1. One state company runs what replaced them.",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278013/"
+ },
+ {
+  "name": "Illinois, bars",
+  "year": "2009",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "Up to six machines in a licensed bar, if the town allows it.",
+  "source_url": "https://en.wikipedia.org/wiki/Illinois_Gaming_Board"
+ },
+ {
+  "name": "Washington State, virtual chips",
+  "year": "2018",
+  "kind": "Prizes",
+  "place": "United States",
+  "detail": "A court found that chips you can't cash can still be a thing of value.",
+  "source_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2018/03/28/16-35010.pdf"
+ },
+ {
+  "name": "Great Britain, betting shops",
+  "year": "2019",
+  "kind": "Stakes",
+  "place": "Great Britain",
+  "detail": "£2 a game on the terminals. It was £100.",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/sn06946/"
  },
  {
   "name": "Virginia: skill games",
@@ -62,6 +110,38 @@
   "place": "United States",
   "detail": "The state Supreme Court ruled on June 15, 2026 that they are slot machines, and the ruling took effect after October 13, 2026.",
   "source_url": "https://www.spotlightpa.org/news/2026/06/skill-games-illegal-pennsylvania-supreme-court-ruling-capitol/"
+ },
+ {
+  "name": "Federal tax form on a slot win",
+  "year": "2026",
+  "kind": "Tax",
+  "place": "United States",
+  "detail": "Prizes of $2,000 or more. It was $1,200 from 1977 to 2025.",
+  "source_url": "https://sbcamericas.com/2025/12/17/irs-slot-tax-threshold-increase/"
+ },
+ {
+  "name": "Gambling losses you can deduct",
+  "year": "2026",
+  "kind": "Tax",
+  "place": "United States",
+  "detail": "90 percent, and only if you itemize.",
+  "source_url": "https://fedlaws.org/how-do-gambling-taxes-work-2026-loss-rules-and-irs-reporting/"
+ },
+ {
+  "name": "Great Britain, pubs",
+  "year": "2026",
+  "kind": "Stakes",
+  "place": "Great Britain",
+  "detail": "£1 a game, with a top prize of £100.",
+  "source_url": "https://slotmachines.uk.com/questions/should-you-bet-max/"
+ },
+ {
+  "name": "California, sweepstakes casinos",
+  "year": "2026",
+  "kind": "Where",
+  "place": "United States",
+  "detail": "Banned from January 1.",
+  "source_url": "https://www.lines.com/sweepstakes-casinos/states/california"
  },
  {
   "name": "Nevada: malfunctions",

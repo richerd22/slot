@@ -7,6 +7,13 @@
   "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
  },
  {
+  "date": "1901",
+  "label": "Hold",
+  "detail": "Fey builds a poker machine that lets you keep your cards.",
+  "era": "Bells",
+  "source_url": "https://casino.guru/guide/video-poker-history"
+ },
+ {
   "date": "1905",
   "label": "To Chicago",
   "detail": "A Fey Liberty Bell turns up at Mills Novelty.",
@@ -98,6 +105,27 @@
   "source_url": "https://krdo.com/?p=1779619"
  },
  {
+  "date": "1977",
+  "label": "$1,200",
+  "detail": "The tax form limit is set, and left alone for 48 years.",
+  "era": "Law",
+  "source_url": "https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/"
+ },
+ {
+  "date": "1979",
+  "label": "Draw Poker",
+  "detail": "Si Redd puts poker on a screen.",
+  "era": "Electric",
+  "source_url": "https://en.wikipedia.org/wiki/Video_poker"
+ },
+ {
+  "date": "1982",
+  "label": "The Galaxy Slot Club",
+  "detail": "Atlantic City starts keeping track.",
+  "era": "Computer",
+  "source_url": "https://archive.triblive.com/news/players-club-card-points-can-add-up-to-rewards/"
+ },
+ {
   "date": "1982-02-24",
   "label": "The filing",
   "detail": "Inge Telnaes applies for his patent.",
@@ -117,6 +145,13 @@
   "detail": "Casinos linked to one jackpot.",
   "era": "Computer",
   "source_url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
+ },
+ {
+  "date": "1988",
+  "label": "Bingo",
+  "detail": "A federal law opens the door to bingo-based machines.",
+  "era": "Law",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10078937"
  },
  {
   "date": "1989",
@@ -154,6 +189,20 @@
   "source_url": "https://igovegas.com/blog/10-biggest-las-vegas-jackpots"
  },
  {
+  "date": "2005-09-15",
+  "label": "Twice",
+  "detail": "Elmer Sherwin wins Megabucks again, at 92.",
+  "era": "Computer",
+  "source_url": "https://lasvegassun.com/news/2005/sep/16/jackpot-strikes-a-second-time-for-man-92/"
+ },
+ {
+  "date": "2007-07-01",
+  "label": "Norway switches off",
+  "detail": "Every slot machine in the country is removed.",
+  "era": "World",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278013/"
+ },
+ {
   "date": "2012",
   "label": "The zone",
   "detail": "Addiction by Design is published.",
@@ -166,6 +215,27 @@
   "detail": "Waterloo measures what the noise does.",
   "era": "Sound",
   "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+ },
+ {
+  "date": "2018-03-28",
+  "label": "A thing of value",
+  "detail": "A court rules on chips that can't be cashed.",
+  "era": "Law",
+  "source_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2018/03/28/16-35010.pdf"
+ },
+ {
+  "date": "2019-04-01",
+  "label": "£100 to £2",
+  "detail": "Britain cuts the bet on shop terminals.",
+  "era": "Law",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/sn06946/"
+ },
+ {
+  "date": "2019-07",
+  "label": "Loose machines",
+  "detail": "A study finds that players can't feel the difference.",
+  "era": "Research",
+  "source_url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
  },
  {
   "date": "2022-10",
@@ -187,6 +257,20 @@
   "detail": "The lower cap for 18 to 24.",
   "era": "Law",
   "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "date": "2026-01-01",
+  "label": "$2,000",
+  "detail": "The tax form limit goes up at last.",
+  "era": "Law",
+  "source_url": "https://sbcamericas.com/2025/12/17/irs-slot-tax-threshold-increase/"
+ },
+ {
+  "date": "2026-01-11",
+  "label": "Dragons",
+  "detail": "A dispute over slot math is settled for $127.5 million.",
+  "era": "Law",
+  "source_url": "https://explore.lnw.com/newsroom/joint-statement-regarding-resolution-of-litigation-between-aristocrat-and-light-wonder/"
  },
  {
   "date": "2026-01-29",

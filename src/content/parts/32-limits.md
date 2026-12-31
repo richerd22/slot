@@ -17,3 +17,13 @@ Other figures moved the other way. Between July and September the average sessio
 ### Why are slots singled out?
 
 They're fast. There's no dealer, no other players and no natural pause. The British government pointed to long sessions, large losses and binge play.[^slt-ukgov]
+
+### What about the machines in betting shops?
+
+They came first. Until 2019 you could bet £100 at a time on the terminals in British betting shops, and do it again in 20 seconds. There were more than 33,000 of them. On April 1, 2019 the limit dropped to £2.[^slt-fobt]
+
+The top prize stayed where it was, at £500.
+
+### What can you win on a pub fruit machine?
+
+£100 at most, for £1 a go. A pub can have two machines without asking anybody, and needs a permit for more.[^slt-ukcat][^slt-ukpub] The big money is all behind other doors: a casino machine in Britain can take £5 and pay £10,000.[^slt-ukcat]

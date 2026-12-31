@@ -16,6 +16,14 @@
   "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
  },
  {
+  "name": "Skill Draw",
+  "year": "1901",
+  "kind": "Mechanical",
+  "place": "San Francisco",
+  "detail": "Fey's poker machine with a hold. Keep some cards, spin the rest.",
+  "source_url": "https://casino.guru/guide/video-poker-history"
+ },
+ {
   "name": "Mills Liberty Bell",
   "year": "1907",
   "kind": "Mechanical",
@@ -64,6 +72,14 @@
   "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
  },
  {
+  "name": "Draw Poker",
+  "year": "1979",
+  "kind": "Video",
+  "place": "Nevada",
+  "detail": "Si Redd's video poker, and the start of IGT.",
+  "source_url": "https://en.wikipedia.org/wiki/Video_poker"
+ },
+ {
   "name": "Virtual-reel machine",
   "year": "1984",
   "kind": "Computer",
@@ -78,6 +94,14 @@
   "place": "Nevada",
   "detail": "Many casinos, one jackpot, starting at $1 million.",
   "source_url": "https://en.wikipedia.org/wiki/International_Game_Technology_(1975%E2%80%932015)"
+ },
+ {
+  "name": "Class II bingo machine",
+  "year": "1988",
+  "kind": "Computer",
+  "place": "Tribal casinos",
+  "detail": "Looks like a slot. Legally, it's bingo.",
+  "source_url": "https://www.tribalgaming.com/news/how-class-ii-gaming-machines-work-explainer/"
  },
  {
   "name": "Wheel of Fortune",
@@ -96,12 +120,44 @@
   "source_url": "https://lasvegassun.com/news/2001/jan/27/slot-machine-maker-taking-a-chance-with-cashless-s/"
  },
  {
+  "name": "Betting shop terminal",
+  "year": "2001",
+  "kind": "Video",
+  "place": "Great Britain",
+  "detail": "Took £100 a time until 2019, then £2.",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/sn06946/"
+ },
+ {
   "name": "Buffalo",
   "year": "2006",
   "kind": "Video",
   "place": "Australia",
   "detail": "Aristocrat's, with the bellow.",
   "source_url": "https://bodog.com/casino/from-monopoly-to-buffalo-11-slot-machines-you-see-everywhere"
+ },
+ {
+  "name": "Multix",
+  "year": "2009",
+  "kind": "Computer",
+  "place": "Norway",
+  "detail": "Knows who you are, and stops when you reach your limit.",
+  "source_url": "https://gamblingriskinformednovascotia.ca/wp-content/uploads/2024/06/Norway-Slots_Jonny_Engebo.pdf"
+ },
+ {
+  "name": "Illinois bar machine",
+  "year": "2012",
+  "kind": "Video",
+  "place": "Illinois",
+  "detail": "Up to six to a bar. More than 50,000 by 2026.",
+  "source_url": "https://igaming-times.com/news/regulatory/illinois-proposes-self-exclusion-cashless-rules-vgts"
+ },
+ {
+  "name": "Dragon Train",
+  "year": "2023",
+  "kind": "Video",
+  "place": "Australia",
+  "detail": "Withdrawn after a $127.5 million settlement.",
+  "source_url": "https://explore.lnw.com/newsroom/joint-statement-regarding-resolution-of-litigation-between-aristocrat-and-light-wonder/"
  },
  {
   "name": "Online slots",

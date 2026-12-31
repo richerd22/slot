@@ -80,6 +80,14 @@
   "source_url": "https://www.cardplayer.com/poker-news/1633879-vegas-slots-hardest-to-win-in-nevada-study-shows"
  },
  {
+  "name": "Second jackpot for Elmer Sherwin",
+  "year": "2005",
+  "kind": "Money",
+  "figure": "$21.1 million",
+  "detail": "He was 92.",
+  "source_url": "https://lasvegassun.com/news/2005/sep/16/jackpot-strikes-a-second-time-for-man-92/"
+ },
+ {
   "name": "What one machine really paid",
   "year": "2007",
   "kind": "Odds",
@@ -150,6 +158,46 @@
   "figure": "28",
   "detail": "And 28 real wins.",
   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4225056"
+ },
+ {
+  "name": "Machines on US bases overseas",
+  "year": "2017",
+  "kind": "Machine",
+  "figure": "More than 3,000",
+  "detail": "In 12 countries.",
+  "source_url": "https://www.military.com/daily-news/2024/06/06/gambling-addiction-democratic-congressman-wants-ban-slot-machines-military-bases.html"
+ },
+ {
+  "name": "Most you could bet at a time in a British betting shop",
+  "year": "2018",
+  "kind": "Law",
+  "figure": "£100",
+  "detail": "£2 since April 2019.",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/sn06946/"
+ },
+ {
+  "name": "Months the loose-slot test ran",
+  "year": "2019",
+  "kind": "Odds",
+  "figure": "9",
+  "detail": "The regulars didn't switch.",
+  "source_url": "https://www.unlv.edu/news/release/myth-busting-unlv-study-reveals-gamblers-cant-detect-slot-machine-payout-percentages"
+ },
+ {
+  "name": "Player's cards in one collectors' guide",
+  "year": "2020",
+  "kind": "Machine",
+  "figure": "12,400",
+  "detail": "From casinos around the world.",
+  "source_url": "https://www.lasvegasadvisor.com/question/club-cards-collector-value/"
+ },
+ {
+  "name": "Fund for Big Fish players",
+  "year": "2021",
+  "kind": "Money",
+  "figure": "$155 million",
+  "detail": "For chips that couldn't be cashed.",
+  "source_url": "https://igamingbusiness.com/legal-compliance/legal/us-federal-court-approves-big-fish-washington-settlement/"
  },
  {
   "name": "Earned for the Las Vegas airport",
@@ -288,6 +336,14 @@
   "source_url": "https://footnotecapital.substack.com/p/the-printer-that-shuts-down-the-casino"
  },
  {
+  "name": "Wait for a hand pay",
+  "year": "2025",
+  "kind": "Money",
+  "figure": "20 to 40 minutes",
+  "detail": "For the form.",
+  "source_url": "https://www.yahoo.com/news/jackpot-irs-threshold-slot-wins-205233947.html"
+ },
+ {
   "name": "Legal minimum payback in Nevada",
   "year": "2026",
   "kind": "Odds",
@@ -334,5 +390,53 @@
   "figure": "About 700,000",
   "detail": "",
   "source_url": "https://everything-pr.com/50-influential-figures-in-online-casinos"
+ },
+ {
+  "name": "Payback on full-pay Jacks or Better",
+  "year": "2026",
+  "kind": "Odds",
+  "figure": "99.54%",
+  "detail": "With every hand played correctly.",
+  "source_url": "https://en.wikipedia.org/wiki/Video_poker"
+ },
+ {
+  "name": "Average pay, slot attendant",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "$14.36 an hour",
+  "detail": "In the United States, in November.",
+  "source_url": "https://www.ziprecruiter.com/Jobs/Slot-Attendant"
+ },
+ {
+  "name": "Settlement over Dragon Train",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "$127.5 million",
+  "detail": "Paid by Light & Wonder to Aristocrat.",
+  "source_url": "https://explore.lnw.com/newsroom/joint-statement-regarding-resolution-of-litigation-between-aristocrat-and-light-wonder/"
+ },
+ {
+  "name": "Bar machines in Illinois",
+  "year": "2026",
+  "kind": "Machine",
+  "figure": "50,141",
+  "detail": "In 8,800 places.",
+  "source_url": "https://igaming-times.com/news/regulatory/illinois-proposes-self-exclusion-cashless-rules-vgts"
+ },
+ {
+  "name": "Lost on bar machines in Illinois",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "$3.31 billion",
+  "detail": "In the year to June.",
+  "source_url": "https://cgfa.ilga.gov/Upload/Wagering%20in%20Illinois%202026.pdf"
+ },
+ {
+  "name": "Payback of Illinois bar machines",
+  "year": "2026",
+  "kind": "Odds",
+  "figure": "About 90.8%",
+  "detail": "Published by the state.",
+  "source_url": "https://communitynews.org/gambling/illinois-online-casinos/"
  }
 ]

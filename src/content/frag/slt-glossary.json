@@ -1,15 +1,27 @@
 [
  {
-  "term": "Reel",
-  "definition": "One of the spinning wheels, or a drawing of one.",
-  "section": "bell",
-  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+  "term": "BAR",
+  "definition": "A symbol said to come from a chewing gum label.",
+  "section": "fruit",
+  "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
  },
  {
-  "term": "Payline",
-  "definition": "The line the symbols have to land on.",
-  "section": "ldw",
-  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+  "term": "Class II",
+  "definition": "Bingo and games like it, in American tribal casinos.",
+  "section": "bingo",
+  "source_url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
+  "term": "Class III",
+  "definition": "Las Vegas slots, table games and most other casino gambling.",
+  "section": "bingo",
+  "source_url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
+  "term": "Comp",
+  "definition": "Something free from the casino, based on how much you've bet.",
+  "section": "card",
+  "source_url": "https://www.casinocitytimes.com/john-grochowski/article/casino-evolution-63145"
  },
  {
   "term": "Fruit machine",
@@ -18,58 +30,16 @@
   "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
  },
  {
-  "term": "BAR",
-  "definition": "A symbol said to come from a chewing gum label.",
-  "section": "fruit",
-  "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
+  "term": "Full pay",
+  "definition": "The version of a video poker game with the best prize list.",
+  "section": "poker",
+  "source_url": "https://en.wikipedia.org/wiki/Video_poker"
  },
  {
-  "term": "One-armed bandit",
-  "definition": "Slang for a slot machine with a side handle.",
-  "section": "bandits",
-  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
- },
- {
-  "term": "Hopper",
-  "definition": "The container of coins inside a machine that pays out wins.",
-  "section": "inside",
-  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
- },
- {
-  "term": "Random number generator",
-  "definition": "The chip that picks each result.",
-  "section": "chip",
-  "source_url": "https://uspto.report/patent/grant/4448419"
- },
- {
-  "term": "Virtual reel",
-  "definition": "A longer reel held in memory, mapped to the stops you can see.",
-  "section": "chip",
-  "source_url": "https://uspto.report/patent/grant/4448419"
- },
- {
-  "term": "Stop",
-  "definition": "A position where a reel can come to rest.",
-  "section": "chip",
-  "source_url": "https://uspto.report/patent/grant/4448419"
- },
- {
-  "term": "Near miss",
-  "definition": "A loss that looks close to a win.",
-  "section": "nearly",
-  "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
- },
- {
-  "term": "Loss disguised as a win",
-  "definition": "A spin that pays back less than the bet and is celebrated anyway.",
-  "section": "ldw",
-  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
- },
- {
-  "term": "Hold",
-  "definition": "The share of all bets the casino keeps.",
-  "section": "odds",
-  "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
+  "term": "Hand pay",
+  "definition": "A win too big for the machine to pay by itself. An attendant pays it.",
+  "section": "lockup",
+  "source_url": "https://en.wikipedia.org/wiki/Hand_pay"
  },
  {
   "term": "Handle",
@@ -78,34 +48,40 @@
   "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
  },
  {
-  "term": "Payback",
-  "definition": "The share of all bets returned to players over the long run.",
+  "term": "Hit frequency",
+  "definition": "How often a spin pays anything.",
+  "section": "maths",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
+ },
+ {
+  "term": "Hold",
+  "definition": "The share of all bets the casino keeps.",
   "section": "odds",
-  "source_url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
+  "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
  },
  {
-  "term": "Stake",
-  "definition": "The amount bet on one spin.",
-  "section": "limits",
-  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+  "term": "Hold and spin",
+  "definition": "A bonus where symbols stay put while the rest spin again.",
+  "section": "copy",
+  "source_url": "https://www.yogonet.com/international/news/2026/01/13/117093-light-wonder-to-pay-aristocrat-1275m-to-settle-trade-secrets-case"
  },
  {
-  "term": "Progressive jackpot",
-  "definition": "A prize that grows with every bet until somebody wins it.",
-  "section": "jackpot",
-  "source_url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
+  "term": "Hopper",
+  "definition": "The container of coins inside a machine that pays out wins.",
+  "section": "inside",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
  },
  {
-  "term": "Ticket-in, ticket-out",
-  "definition": "A system that pays in barcoded slips.",
-  "section": "coins",
-  "source_url": "https://en.wikipedia.org/wiki/Ticket-in,_ticket-out"
+  "term": "Loose",
+  "definition": "Said of a machine that pays back more than others. You can't tell by playing.",
+  "section": "loose",
+  "source_url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
  },
  {
-  "term": "Time on device",
-  "definition": "The industry's phrase for how long somebody keeps playing.",
-  "section": "zone",
-  "source_url": "https://ncfamily.org/interview-natasha-dow-schull-ph-d/"
+  "term": "Loss disguised as a win",
+  "definition": "A spin that pays back less than the bet and is celebrated anyway.",
+  "section": "ldw",
+  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
  },
  {
   "term": "Machine zone",
@@ -114,16 +90,16 @@
   "source_url": "https://www.natashadowschull.org/addiction-by-design/"
  },
  {
-  "term": "Trade stimulator",
-  "definition": "A small countertop game that paid in goods.",
-  "section": "golden",
-  "source_url": "http://antiquewhs.com/Feature2006/feature-oct06.htm"
+  "term": "Near miss",
+  "definition": "A loss that looks close to a win.",
+  "section": "nearly",
+  "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
  },
  {
-  "term": "Pokie",
-  "definition": "The Australian name for a slot machine.",
-  "section": "pokies",
-  "source_url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
+  "term": "One-armed bandit",
+  "definition": "Slang for a slot machine with a side handle.",
+  "section": "bandits",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
  },
  {
   "term": "Pachinko",
@@ -138,10 +114,46 @@
   "source_url": "https://japaneserituals.com/pachinko/"
  },
  {
-  "term": "Skill stop",
-  "definition": "A button to stop a reel, once used to argue that a slot was a game of skill.",
-  "section": "golden",
-  "source_url": "https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=1223&context=grrj"
+  "term": "Par",
+  "definition": "What a machine is set to keep, as a share of all bets.",
+  "section": "loose",
+  "source_url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
+ },
+ {
+  "term": "Payback",
+  "definition": "The share of all bets returned to players over the long run.",
+  "section": "odds",
+  "source_url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
+ },
+ {
+  "term": "Payline",
+  "definition": "The line the symbols have to land on.",
+  "section": "ldw",
+  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+ },
+ {
+  "term": "Pokie",
+  "definition": "The Australian name for a slot machine.",
+  "section": "pokies",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
+ },
+ {
+  "term": "Progressive jackpot",
+  "definition": "A prize that grows with every bet until somebody wins it.",
+  "section": "jackpot",
+  "source_url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
+ },
+ {
+  "term": "Random number generator",
+  "definition": "The chip that picks each result.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Reel",
+  "definition": "One of the spinning wheels, or a drawing of one.",
+  "section": "bell",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
  },
  {
   "term": "Skill game",
@@ -150,15 +162,75 @@
   "source_url": "https://www.spotlightpa.org/news/2026/06/skill-games-illegal-pennsylvania-supreme-court-ruling-capitol/"
  },
  {
+  "term": "Skill stop",
+  "definition": "A button to stop a reel, once used to argue that a slot was a game of skill.",
+  "section": "golden",
+  "source_url": "https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=1223&context=grrj"
+ },
+ {
+  "term": "Slot club",
+  "definition": "A casino's membership scheme. The card counts what you bet.",
+  "section": "card",
+  "source_url": "https://archive.triblive.com/news/players-club-card-points-can-add-up-to-rewards/"
+ },
+ {
+  "term": "Social casino",
+  "definition": "An app with slot machines and no cash prizes.",
+  "section": "free",
+  "source_url": "https://komonews.com/news/local/state-ag-seeks-to-end-social-casino-apps-despite-previous-gambling-guidance-washington-state-gambling-commission-playtika-bingo-blitz-big-fish-casino-currency"
+ },
+ {
+  "term": "Stake",
+  "definition": "The amount bet on one spin.",
+  "section": "limits",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "term": "Stop",
+  "definition": "A position where a reel can come to rest.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Ticket-in, ticket-out",
+  "definition": "A system that pays in barcoded slips.",
+  "section": "coins",
+  "source_url": "https://en.wikipedia.org/wiki/Ticket-in,_ticket-out"
+ },
+ {
+  "term": "Time on device",
+  "definition": "The industry's phrase for how long somebody keeps playing.",
+  "section": "zone",
+  "source_url": "https://ncfamily.org/interview-natasha-dow-schull-ph-d/"
+ },
+ {
+  "term": "Trade stimulator",
+  "definition": "A small countertop game that paid in goods.",
+  "section": "golden",
+  "source_url": "http://antiquewhs.com/Feature2006/feature-oct06.htm"
+ },
+ {
+  "term": "Video gaming terminal",
+  "definition": "The legal name for a slot machine in an Illinois bar.",
+  "section": "bar",
+  "source_url": "https://cgfa.ilga.gov/Upload/Wagering%20in%20Illinois%202026.pdf"
+ },
+ {
+  "term": "Virtual reel",
+  "definition": "A longer reel held in memory, mapped to the stops you can see.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
   "term": "Volatility",
   "definition": "How unevenly a game pays. High means rarer, bigger prizes.",
   "section": "maths",
   "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
  },
  {
-  "term": "Hit frequency",
-  "definition": "How often a spin pays anything.",
-  "section": "maths",
-  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
+  "term": "W-2G",
+  "definition": "The American tax form for a gambling win.",
+  "section": "lockup",
+  "source_url": "https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/"
  }
 ]

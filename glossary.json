@@ -6,10 +6,40 @@
   "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
  },
  {
+  "term": "Class II",
+  "definition": "Bingo and games like it, in American tribal casinos.",
+  "section": "bingo",
+  "source_url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
+  "term": "Class III",
+  "definition": "Las Vegas slots, table games and most other casino gambling.",
+  "section": "bingo",
+  "source_url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
+  "term": "Comp",
+  "definition": "Something free from the casino, based on how much you've bet.",
+  "section": "card",
+  "source_url": "https://www.casinocitytimes.com/john-grochowski/article/casino-evolution-63145"
+ },
+ {
   "term": "Fruit machine",
   "definition": "The British name for a slot machine.",
   "section": "fruit",
   "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "Full pay",
+  "definition": "The version of a video poker game with the best prize list.",
+  "section": "poker",
+  "source_url": "https://en.wikipedia.org/wiki/Video_poker"
+ },
+ {
+  "term": "Hand pay",
+  "definition": "A win too big for the machine to pay by itself. An attendant pays it.",
+  "section": "lockup",
+  "source_url": "https://en.wikipedia.org/wiki/Hand_pay"
  },
  {
   "term": "Handle",
@@ -30,10 +60,22 @@
   "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
  },
  {
+  "term": "Hold and spin",
+  "definition": "A bonus where symbols stay put while the rest spin again.",
+  "section": "copy",
+  "source_url": "https://www.yogonet.com/international/news/2026/01/13/117093-light-wonder-to-pay-aristocrat-1275m-to-settle-trade-secrets-case"
+ },
+ {
   "term": "Hopper",
   "definition": "The container of coins inside a machine that pays out wins.",
   "section": "inside",
   "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "Loose",
+  "definition": "Said of a machine that pays back more than others. You can't tell by playing.",
+  "section": "loose",
+  "source_url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
  },
  {
   "term": "Loss disguised as a win",
@@ -70,6 +112,12 @@
   "definition": "The Japanese kind of slot machine.",
   "section": "pachinko",
   "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
+  "term": "Par",
+  "definition": "What a machine is set to keep, as a share of all bets.",
+  "section": "loose",
+  "source_url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
  },
  {
   "term": "Payback",
@@ -120,6 +168,18 @@
   "source_url": "https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=1223&context=grrj"
  },
  {
+  "term": "Slot club",
+  "definition": "A casino's membership scheme. The card counts what you bet.",
+  "section": "card",
+  "source_url": "https://archive.triblive.com/news/players-club-card-points-can-add-up-to-rewards/"
+ },
+ {
+  "term": "Social casino",
+  "definition": "An app with slot machines and no cash prizes.",
+  "section": "free",
+  "source_url": "https://komonews.com/news/local/state-ag-seeks-to-end-social-casino-apps-despite-previous-gambling-guidance-washington-state-gambling-commission-playtika-bingo-blitz-big-fish-casino-currency"
+ },
+ {
   "term": "Stake",
   "definition": "The amount bet on one spin.",
   "section": "limits",
@@ -150,6 +210,12 @@
   "source_url": "http://antiquewhs.com/Feature2006/feature-oct06.htm"
  },
  {
+  "term": "Video gaming terminal",
+  "definition": "The legal name for a slot machine in an Illinois bar.",
+  "section": "bar",
+  "source_url": "https://cgfa.ilga.gov/Upload/Wagering%20in%20Illinois%202026.pdf"
+ },
+ {
   "term": "Virtual reel",
   "definition": "A longer reel held in memory, mapped to the stops you can see.",
   "section": "chip",
@@ -160,5 +226,11 @@
   "definition": "How unevenly a game pays. High means rarer, bigger prizes.",
   "section": "maths",
   "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
+ },
+ {
+  "term": "W-2G",
+  "definition": "The American tax form for a gambling win.",
+  "section": "lockup",
+  "source_url": "https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/"
  }
 ]

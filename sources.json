@@ -115,522 +115,888 @@
  },
  {
   "n": 20,
+  "key": "slt-tribal2",
+  "title": "Tribal Gaming: How Class II machines actually work (2026)",
+  "url": "https://www.tribalgaming.com/news/how-class-ii-gaming-machines-work-explainer/"
+ },
+ {
+  "n": 21,
+  "key": "slt-pbingo",
+  "title": "US Patent 10,078,937: Unified gaming machine, on bingo-based games",
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10078937"
+ },
+ {
+  "n": 22,
+  "key": "slt-tribal1",
+  "title": "Tribal Gaming: Class II and Class III, what the distinction means (2026)",
+  "url": "https://www.tribalgaming.com/news/class-ii-vs-class-iii-tribal-gaming-explainer/"
+ },
+ {
+  "n": 23,
   "key": "slt-untapped2",
   "title": "Untapped New York: Frank Costello and slot machines",
   "url": "https://www.untappedcities.com/the-one-armed-bandit-frank-costello-and-slot-machines-in-the-new-york-cosa-nostra/"
  },
  {
-  "n": 21,
+  "n": 24,
   "key": "slt-nyt34",
   "title": "Rare Newspapers: The New York Times, October 14, 1934",
   "url": "https://www.rarenewspapers.com/view/638442"
  },
  {
-  "n": 22,
+  "n": 25,
   "key": "slt-lgw",
   "title": "La Guardia and Wagner Archives: La Guardia takes a sledgehammer",
   "url": "https://laguardiawagnerarchives.blogspot.com/2013/10/fiorello-la-guardia-takes-sledge-hammer.html"
  },
  {
-  "n": 23,
+  "n": 26,
   "key": "slt-sfo",
   "title": "SFO Museum: Games of chance, gambling devices of the mechanical age",
   "url": "https://www.sfomuseum.org/exhibitions/games-chance-gambling-devices-mechanical-age/gallery"
  },
  {
-  "n": 24,
+  "n": 27,
   "key": "slt-telnaes",
   "title": "US Patent 4,448,419: Electronic gaming device utilizing a random number generator",
   "url": "https://uspto.report/patent/grant/4448419"
  },
  {
-  "n": 25,
+  "n": 28,
   "key": "slt-krdo",
   "title": "KRDO: The evolution of casino gaming technology",
   "url": "https://krdo.com/?p=1779619"
  },
  {
-  "n": 26,
+  "n": 29,
   "key": "slt-harrigan1",
   "title": "Journal of Gambling Issues: Slot machine structural characteristics, distorted player views (2007)",
   "url": "https://epe.bac-lac.gc.ca/100/201/300/jrn_gambling_issues/html/2008/no22/issue20/06harrigan.htm"
  },
  {
-  "n": 27,
+  "n": 30,
   "key": "slt-nv14",
   "title": "Nevada Gaming Commission: Regulation 14",
   "url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
  },
  {
-  "n": 28,
+  "n": 31,
+  "key": "slt-wpoker",
+  "title": "Wikipedia: Video poker",
+  "url": "https://en.wikipedia.org/wiki/Video_poker"
+ },
+ {
+  "n": 32,
+  "key": "slt-ppoker",
+  "title": "US Patent 11,322,002, with a history of poker machines",
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11322002"
+ },
+ {
+  "n": 33,
+  "key": "slt-guru",
+  "title": "Casino Guru: The history of video poker",
+  "url": "https://casino.guru/guide/video-poker-history"
+ },
+ {
+  "n": 34,
+  "key": "slt-ppat",
+  "title": "US Patent 7,575,513: Double draw poker-type reel-type gaming system",
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7575513"
+ },
+ {
+  "n": 35,
   "key": "slt-decoded",
   "title": "Slot Decoded: How slot machines are made (2026)",
   "url": "https://slotdecoded.com/how-slot-machines-are-made/"
  },
  {
-  "n": 29,
+  "n": 36,
   "key": "slt-gameace",
   "title": "Game-Ace: How a slot goes from math model to live game (2026)",
   "url": "https://game-ace.com/blog/slot-game-development-process/"
  },
  {
-  "n": 30,
+  "n": 37,
   "key": "slt-sourcecode",
   "title": "SourceCodeLab: Slot game development (2026)",
   "url": "https://sourcecodelab.co/blog/slot-game-development-features-process/"
  },
  {
-  "n": 31,
+  "n": 38,
   "key": "slt-patent",
   "title": "US Patent 12,536,864: Slot game development, definitions of hit frequency and volatility",
   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
  },
  {
-  "n": 32,
+  "n": 39,
   "key": "slt-idea",
   "title": "Idea Usher: Slot game development guide (2026)",
   "url": "https://ideausher.com/blog/slot-game-development-math-features-cost/"
  },
  {
-  "n": 33,
+  "n": 40,
   "key": "slt-harrigan2",
   "title": "Harrigan: Slot machines, creating near misses using high award symbol ratios",
   "url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
  },
  {
-  "n": 34,
+  "n": 41,
+  "key": "slt-yogo",
+  "title": "Yogonet: The Dragon Link settlement (January 2026)",
+  "url": "https://www.yogonet.com/international/news/2026/01/13/117093-light-wonder-to-pay-aristocrat-1275m-to-settle-trade-secrets-case"
+ },
+ {
+  "n": 42,
+  "key": "slt-waristo",
+  "title": "Wikipedia: Aristocrat Leisure",
+  "url": "https://en.wikipedia.org/wiki/Aristocrat_Leisure"
+ },
+ {
+  "n": 43,
+  "key": "slt-lnwsec",
+  "title": "Light & Wonder: quarterly report to the SEC (March 2026)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0000750004/000075000426000022/lnw-20260331.htm"
+ },
+ {
+  "n": 44,
+  "key": "slt-lnwjoint",
+  "title": "Light & Wonder and Aristocrat: Joint statement (January 11, 2026)",
+  "url": "https://explore.lnw.com/newsroom/joint-statement-regarding-resolution-of-litigation-between-aristocrat-and-light-wonder/"
+ },
+ {
+  "n": 45,
   "key": "slt-uw1",
   "title": "University of Waterloo: Music to gamblers' ears",
   "url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
  },
  {
-  "n": 35,
+  "n": 46,
   "key": "slt-dixon1",
   "title": "Journal of Gambling Studies: The impact of sound in slot machine play",
   "url": "https://link.springer.com/article/10.1007%2Fs10899-013-9391-8"
  },
  {
-  "n": 36,
+  "n": 47,
   "key": "slt-uw2",
   "title": "University of Waterloo: What does winning sound like to you?",
   "url": "https://uwaterloo.ca/news/what-does-winning-sound-you"
  },
  {
-  "n": 37,
+  "n": 48,
   "key": "slt-20k",
   "title": "Twenty Thousand Hertz: Slot machines",
   "url": "https://www.20k.org/episodes/slotmachines"
  },
  {
-  "n": 38,
+  "n": 49,
   "key": "slt-cdm",
   "title": "Create Digital Music: Ben Long on game sound",
   "url": "https://test.cdm.link/?p=15561"
  },
  {
-  "n": 39,
+  "n": 50,
   "key": "slt-covers",
   "title": "Covers: The science of casino audio",
   "url": "https://www.covers.com/entertainment/the-science-of-casino-audio"
  },
  {
-  "n": 40,
+  "n": 51,
   "key": "slt-universe",
   "title": "The Music Universe: The music behind slot machines",
   "url": "https://themusicuniverse.com/all-the-bells-and-whistles-the-music-behind-slot-machine/"
  },
  {
-  "n": 41,
+  "n": 52,
   "key": "slt-vegasinc",
   "title": "Vegas Inc: Wheel of Fortune slots after 30 years (2026)",
   "url": "https://vegasinc.lasvegassun.com/business/2026/jun/08/innovative-wheel-of-fortune-slot-machine-continues/"
  },
  {
-  "n": 42,
+  "n": 53,
   "key": "slt-wof30",
   "title": "Casino Compendium: 30 years of Wheel of Fortune slots",
   "url": "https://casinocompendium.com/en/igt-celebrates-30-years-of-wheel-of-fortune-slots-with-global-multi-channel-campaign/"
  },
  {
-  "n": 43,
+  "n": 54,
   "key": "slt-gamerica",
   "title": "Gaming America: The thought behind the slot",
   "url": "https://gamingamerica.com/news/8234/the-thought-behind-the-slot-why-did-certain-slot-themes-become-successful"
  },
  {
-  "n": 44,
+  "n": 55,
   "key": "slt-bodog",
   "title": "Bodog: Slot machines you see everywhere",
   "url": "https://bodog.com/casino/from-monopoly-to-buffalo-11-slot-machines-you-see-everywhere"
  },
  {
-  "n": 45,
+  "n": 56,
   "key": "slt-ccthemes",
   "title": "Casino Player: Slots and themes",
   "url": "https://www.casinocenter.com/slots-and-themes/"
  },
  {
-  "n": 46,
+  "n": 57,
   "key": "slt-cplayer",
   "title": "Casino Player: The slot influencer",
   "url": "https://www.casinocenter.com/the-slot-influencer/"
  },
  {
-  "n": 47,
+  "n": 58,
   "key": "slt-cdc",
   "title": "CDC Gaming: Influencers and a new spectator sport (2020)",
   "url": "https://cdcgaming.com/commentary/adams-analysis-q2-2020-influencers-and-a-new-spectator-sport/"
  },
  {
-  "n": 48,
+  "n": 59,
   "key": "slt-epr",
   "title": "Everything-PR: Online casino influencers (2026)",
   "url": "https://everything-pr.com/50-influential-figures-in-online-casinos"
  },
  {
-  "n": 49,
+  "n": 60,
   "key": "slt-casinocom",
   "title": "Casino.com: How Brian Christopher makes money (2025)",
   "url": "https://www.casino.com/blog/2025/02/17/brian-christopher-slots-net-worth/"
  },
  {
-  "n": 50,
+  "n": 61,
   "key": "slt-7mm",
   "title": "7 Minute Miles: Brian Christopher Slots (2021)",
   "url": "https://7minutemiles.com/2021/03/26/brian-christopher-slots/"
  },
  {
-  "n": 51,
+  "n": 62,
   "key": "slt-filmdaily",
   "title": "Film Daily: Celebrity slot endorsements (2026)",
   "url": "https://filmdaily.co/news/celebrity-slot-endorsements-play-slots-online-casino/"
  },
  {
-  "n": 52,
+  "n": 63,
   "key": "slt-bcslots",
   "title": "BCSlots: News articles and press mentions",
   "url": "http://www.bcslots.com/featured-articles.html"
  },
  {
-  "n": 53,
+  "n": 64,
   "key": "slt-ftc",
   "title": "USA Today, via PressReader: FTC says YouTubers plugged games for pay (2016)",
   "url": "https://www.pressreader.com/usa/usa-today-us-edition/20160713/281917362415982"
  },
  {
-  "n": 54,
+  "n": 65,
+  "key": "slt-massarb",
+  "title": "Mass Arbitration: Social casino appeal over Apple, Google and Meta (2026)",
+  "url": "https://massarbitration.co/news/social-casino-section-230-ninth-circuit-argument"
+ },
+ {
+  "n": 66,
+  "key": "slt-cnd",
+  "title": "Casino News Daily: Court approves the Big Fish settlement (2021)",
+  "url": "https://www.casinonewsdaily.com/blog/2021/03/03/court-approves-155-million-settlement-in-big-fish-illegal-gambling-case/"
+ },
+ {
+  "n": 67,
+  "key": "slt-ca9",
+  "title": "US Court of Appeals, Ninth Circuit: Kater v. Churchill Downs (2018, PDF)",
+  "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2018/03/28/16-35010.pdf"
+ },
+ {
+  "n": 68,
+  "key": "slt-igbbig",
+  "title": "iGaming Business: Court approves the Big Fish settlement",
+  "url": "https://igamingbusiness.com/legal-compliance/legal/us-federal-court-approves-big-fish-washington-settlement/"
+ },
+ {
+  "n": 69,
+  "key": "slt-settle",
+  "title": "Settlement Insight: The Big Fish settlement",
+  "url": "https://settlementinsight.com/big-fish-settlement"
+ },
+ {
+  "n": 70,
+  "key": "slt-komo",
+  "title": "KOMO News: State attorney general sues over social casino apps (2026)",
+  "url": "https://komonews.com/news/local/state-ag-seeks-to-end-social-casino-apps-despite-previous-gambling-guidance-washington-state-gambling-commission-playtika-bingo-blitz-big-fish-casino-currency"
+ },
+ {
+  "n": 71,
+  "key": "slt-lines",
+  "title": "Lines: California's sweepstakes casino ban (2026)",
+  "url": "https://www.lines.com/sweepstakes-casinos/states/california"
+ },
+ {
+  "n": 72,
+  "key": "slt-wsn",
+  "title": "WSN: Where sweepstakes casinos are banned (November 2026)",
+  "url": "https://www.wsn.com/sweepstakes/legal/"
+ },
+ {
+  "n": 73,
+  "key": "slt-sweepwiz",
+  "title": "SweepWiz: Sweepstakes casino law tracker (December 2026)",
+  "url": "https://sweepwiz.com/sweepstakes-law-tracker/"
+ },
+ {
+  "n": 74,
   "key": "slt-footnote",
   "title": "Footnote Capital: The printer that shuts down the casino",
   "url": "https://footnotecapital.substack.com/p/the-printer-that-shuts-down-the-casino"
  },
  {
-  "n": 55,
+  "n": 75,
   "key": "slt-titopat",
   "title": "US Patent 6,729,958: Gaming system with ticket-in/ticket-out capability",
   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6729958"
  },
  {
-  "n": 56,
+  "n": 76,
   "key": "slt-tito",
   "title": "Wikipedia: Ticket-in, ticket-out",
   "url": "https://en.wikipedia.org/wiki/Ticket-in,_ticket-out"
  },
  {
-  "n": 57,
+  "n": 77,
   "key": "slt-sun2001",
   "title": "Las Vegas Sun: Cashless slots system (January 2001)",
   "url": "https://lasvegassun.com/news/2001/jan/27/slot-machine-maker-taking-a-chance-with-cashless-s/"
  },
  {
-  "n": 58,
+  "n": 78,
   "key": "slt-sun2010",
   "title": "Las Vegas Sun: Coin-operated slots bring back sound of old Vegas (2010)",
   "url": "https://lasvegassun.com/news/2010/apr/20/many-players-eager-get-their-hands-dirty/"
  },
  {
-  "n": 59,
+  "n": 79,
   "key": "slt-dixon2",
   "title": "Using sound to unmask losses disguised as wins",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8144080"
  },
  {
-  "n": 60,
+  "n": 80,
   "key": "slt-uw3",
   "title": "Dixon et al.: The impact of sound in modern multiline video slot machine play (2013)",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4225056"
  },
  {
-  "n": 61,
+  "n": 81,
   "key": "slt-schull",
   "title": "Natasha Dow Schull: Addiction by Design",
   "url": "https://www.natashadowschull.org/addiction-by-design/"
  },
  {
-  "n": 62,
+  "n": 82,
   "key": "slt-knpr",
   "title": "KNPR: The machine zone (2012)",
   "url": "https://knpr.org/show/knprs-state-of-nevada/2012-10-03/gambling-addiction-the-machine-zone"
  },
  {
-  "n": 63,
+  "n": 83,
   "key": "slt-rwjf",
   "title": "Robert Wood Johnson Foundation: Interview with Natasha Dow Schull",
   "url": "https://www.natashadowschull.org/wp-content/uploads/2018/05/rwjf-blog.pdf"
  },
  {
-  "n": 64,
+  "n": 84,
   "key": "slt-ncfamily",
   "title": "NC Family: Interview with Natasha Dow Schull",
   "url": "https://ncfamily.org/interview-natasha-dow-schull-ph-d/"
  },
  {
-  "n": 65,
+  "n": 85,
   "key": "slt-ukgov",
   "title": "UK Government: New £2 maximum stake for under 25s",
   "url": "https://gov.uk/government/news/new-2-maximum-stake-for-under-25s-playing-online-slots"
  },
  {
-  "n": 66,
+  "n": 86,
   "key": "slt-beer",
   "title": "American Craft Beer: Why there are no clocks on a casino floor",
   "url": "https://www.americancraftbeer.com/why-there-are-no-clocks-or-windows-on-a-casino-floor/"
  },
  {
-  "n": 67,
+  "n": 87,
   "key": "slt-frankfloor",
   "title": "CDC Gaming: A designer's view of the casino experience",
   "url": "https://cdcgaming.com/commentary/frank-floor-talk-a-designers-view-of-the-casino-experience/"
  },
  {
-  "n": 68,
+  "n": 88,
   "key": "slt-friedman",
   "title": "Wikipedia: Bill Friedman",
   "url": "https://en.wikipedia.org/wiki/Bill_Friedman"
  },
  {
-  "n": 69,
+  "n": 89,
   "key": "slt-earch",
   "title": "e-architect: Architecture and design of casinos",
   "url": "https://www.e-architect.com/lasvegas/meaningful-architecture-and-design-of-casinos"
  },
  {
-  "n": 70,
+  "n": 90,
   "key": "slt-postpear",
   "title": "Postpear: Environments and behavior, Friedman and Thomas",
   "url": "https://postpear.com/post/why-beautiful-environments-change-human-behaviour/"
  },
  {
-  "n": 71,
+  "n": 91,
   "key": "slt-ecmag",
   "title": "Electrical Contractor: Above the noise",
   "url": "https://www.ecmag.com/magazine/articles/article-detail/systems-above-noise"
  },
  {
-  "n": 72,
+  "n": 92,
   "key": "slt-nonoise",
   "title": "NIOSH: Criteria for occupational noise exposure (1998)",
   "url": "https://nonoise.org/hearing/criteria/criteria.htm"
  },
  {
-  "n": 73,
+  "n": 93,
   "key": "slt-niosh",
   "title": "NIOSH: Evaluation of employee noise exposures at a casino",
   "url": "https://www.cdc.gov/niosh/hhe/reports/pdfs/2003-0157-2934.pdf"
  },
  {
-  "n": 74,
+  "n": 94,
+  "key": "slt-trib",
+  "title": "TribLive: Players club card points (2012)",
+  "url": "https://archive.triblive.com/news/players-club-card-points-can-add-up-to-rewards/"
+ },
+ {
+  "n": 95,
+  "key": "slt-lvacard",
+  "title": "Las Vegas Advisor: Do defunct players club cards have collector value? (2020)",
+  "url": "https://www.lasvegasadvisor.com/question/club-cards-collector-value/"
+ },
+ {
+  "n": 96,
+  "key": "slt-cctclub",
+  "title": "Casino City Times: The first slot club, remembered",
+  "url": "https://www.casinocitytimes.com/john-robison/article/ask-the-slot-expert-how-do-you-track-the-number-of-hands-you-play-in-a-session-68421"
+ },
+ {
+  "n": 97,
+  "key": "slt-cctevo",
+  "title": "Casino City Times: Casino evolution",
+  "url": "https://www.casinocitytimes.com/john-grochowski/article/casino-evolution-63145"
+ },
+ {
+  "n": 98,
+  "key": "slt-master",
+  "title": "Vegas Master: Important gambling innovations",
+  "url": "https://www.vegasmaster.com/important-gambling-innovations-in-modern-history/"
+ },
+ {
+  "n": 99,
   "key": "slt-rjair",
   "title": "Las Vegas Review-Journal: Airport slots pass $1 billion (2022)",
   "url": "https://www.reviewjournal.com/?p=2667631"
  },
  {
-  "n": 75,
+  "n": 100,
   "key": "slt-casorg",
   "title": "Casino.org: Las Vegas airport slots hit the $1 billion mark (2022)",
   "url": "https://www.casino.org/news/las-vegas-airport-slot-machines-hit-1b-milestone/"
  },
  {
-  "n": 76,
+  "n": 101,
   "key": "slt-yair",
   "title": "Yahoo News UK: Tourist wins $1.3 million at the airport",
   "url": "https://uk.news.yahoo.com/lucky-tourist-wins-1-3m-165155622.html"
  },
  {
-  "n": 77,
+  "n": 102,
+  "key": "slt-wigb",
+  "title": "Wikipedia: Illinois Gaming Board",
+  "url": "https://en.wikipedia.org/wiki/Illinois_Gaming_Board"
+ },
+ {
+  "n": 103,
+  "key": "slt-cgfa26",
+  "title": "Illinois legislature: Wagering in Illinois, 2026 update (PDF)",
+  "url": "https://cgfa.ilga.gov/Upload/Wagering%20in%20Illinois%202026.pdf"
+ },
+ {
+  "n": 104,
+  "key": "slt-igtimes",
+  "title": "iGaming Times: Illinois proposes self-exclusion for bar machines (2026)",
+  "url": "https://igaming-times.com/news/regulatory/illinois-proposes-self-exclusion-cashless-rules-vgts"
+ },
+ {
+  "n": 105,
+  "key": "slt-gnil",
+  "title": "Gambling News: Video gambling across 200 towns (2026)",
+  "url": "https://www.gamblingnews.com/news/rethinking-rules-chicago-area-sees-video-gambling-spread-across-200-towns/"
+ },
+ {
+  "n": 106,
+  "key": "slt-cn",
+  "title": "Community News: What Illinois machines pay back (2026)",
+  "url": "https://communitynews.org/gambling/illinois-online-casinos/"
+ },
+ {
+  "n": 107,
+  "key": "slt-wball",
+  "title": "Wikipedia: Bally's Chicago",
+  "url": "https://en.wikipedia.org/wiki/Bally%27s_Chicago"
+ },
+ {
+  "n": 108,
   "key": "slt-cardplayer",
   "title": "Card Player: Slot hold across Nevada",
   "url": "https://www.cardplayer.com/poker-news/1633879-vegas-slots-hardest-to-win-in-nevada-study-shows"
  },
  {
-  "n": 78,
+  "n": 109,
   "key": "slt-unlvhold",
   "title": "UNLV Center for Gaming Research: Nevada slot hold, 2004 to 2025",
   "url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
  },
  {
-  "n": 79,
+  "n": 110,
   "key": "slt-colorado",
   "title": "Colorado Division of Gaming: Playing in a casino",
   "url": "https://sbg.colorado.gov/playing-in-a-casino-gaming"
  },
  {
-  "n": 80,
+  "n": 111,
+  "key": "slt-phys",
+  "title": "Phys.org: Gamblers can't detect slot payout percentages (2019)",
+  "url": "https://phys.org/news/2019-07-myth-busting-reveals-gamblers-slot-machine.html"
+ },
+ {
+  "n": 112,
+  "key": "slt-unlvloose",
+  "title": "University of Nevada, Las Vegas: Gamblers can't detect payout percentages",
+  "url": "https://www.unlv.edu/news/release/myth-busting-unlv-study-reveals-gamblers-cant-detect-slot-machine-payout-percentages"
+ },
+ {
+  "n": 113,
+  "key": "slt-knprloose",
+  "title": "KNPR: Can players tell whether slot machines are loose? (2019)",
+  "url": "https://knpr.org/knpr/2019-01/can-players-tell-whether-slot-machines-are-loose"
+ },
+ {
+  "n": 114,
+  "key": "slt-cdcloose",
+  "title": "CDC Gaming: Professor calls it a myth that players can detect an edge (2019)",
+  "url": "https://cdcgaming.com/study-unlv-professor-calls-it-a-myth-that-players-can-detect-an-edge-on-slot-machines/"
+ },
+ {
+  "n": 115,
+  "key": "slt-grrj",
+  "title": "Lucas and Singh: Estimating the ability of gamblers to detect differences in payback",
+  "url": "https://oasis.library.unlv.edu/grrj/vol15/iss1/2/"
+ },
+ {
+  "n": 116,
+  "key": "slt-lvsmyth",
+  "title": "Las Vegas Sun: Five slot myths (2017)",
+  "url": "https://lasvegassun.com/news/2017/may/11/5-slot-myths-why-what-you-think-you-know-is-wrong/"
+ },
+ {
+  "n": 117,
   "key": "slt-igovegas",
   "title": "iGoVegas: The biggest Las Vegas jackpots",
   "url": "https://igovegas.com/blog/10-biggest-las-vegas-jackpots"
  },
  {
-  "n": 81,
+  "n": 118,
   "key": "slt-cdcpull",
   "title": "CDC Gaming: Life-changing money, with just one pull",
   "url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
  },
  {
-  "n": 82,
+  "n": 119,
   "key": "slt-igtwiki",
   "title": "Wikipedia: International Game Technology",
   "url": "https://en.wikipedia.org/wiki/International_Game_Technology_(1975%E2%80%932015)"
  },
  {
-  "n": 83,
+  "n": 120,
   "key": "slt-casinoshunter",
   "title": "CasinosHunter: Biggest slot wins and their odds",
   "url": "https://casinoshunter.com/hub/big-slot-wins/"
  },
  {
-  "n": 84,
+  "n": 121,
+  "key": "slt-sherwin",
+  "title": "Las Vegas Sun: Jackpot strikes a second time for a man of 92 (2005)",
+  "url": "https://lasvegassun.com/news/2005/sep/16/jackpot-strikes-a-second-time-for-man-92/"
+ },
+ {
+  "n": 122,
   "key": "slt-megam",
   "title": "Wikipedia: Mega Millions",
   "url": "https://en.wikipedia.org/wiki/Mega_Millions"
  },
  {
-  "n": 85,
+  "n": 123,
+  "key": "slt-whand",
+  "title": "Wikipedia: Hand pay",
+  "url": "https://en.wikipedia.org/wiki/Hand_pay"
+ },
+ {
+  "n": 124,
+  "key": "slt-cbtax",
+  "title": "CasinoBeats: IRS raises the slot jackpot threshold (2025)",
+  "url": "https://casinobeats.com/2025/12/19/irs-slot-jackpot-reporting-threshold-2000/"
+ },
+ {
+  "n": 125,
+  "key": "slt-yahootax",
+  "title": "KLAS, via Yahoo: IRS threshold for slot wins (2025)",
+  "url": "https://www.yahoo.com/news/jackpot-irs-threshold-slot-wins-205233947.html"
+ },
+ {
+  "n": 126,
+  "key": "slt-sbctax",
+  "title": "SBC Americas: IRS confirms the 2026 slot threshold (2025)",
+  "url": "https://sbcamericas.com/2025/12/17/irs-slot-tax-threshold-increase/"
+ },
+ {
+  "n": 127,
+  "key": "slt-catal",
+  "title": "Catalina Structured Funding: Taxes on casino winnings, 2026",
+  "url": "https://www.catalinastructuredfunding.com/blog/casino-winnings-tax-guide"
+ },
+ {
+  "n": 128,
+  "key": "slt-fedlaws",
+  "title": "FedLaws: How gambling taxes work, 2026 loss rules",
+  "url": "https://fedlaws.org/how-do-gambling-taxes-work-2026-loss-rules-and-irs-reporting/"
+ },
+ {
+  "n": 129,
+  "key": "slt-zip",
+  "title": "ZipRecruiter: Slot attendant pay (November 2026)",
+  "url": "https://www.ziprecruiter.com/Jobs/Slot-Attendant"
+ },
+ {
+  "n": 130,
   "key": "slt-citytimes",
   "title": "Casino City Times: Slot machine malfunctions",
   "url": "https://www.casinocitytimes.com/larry-mak/article/slot-machine-malfunctions-49858"
  },
  {
-  "n": 86,
+  "n": 131,
   "key": "slt-sengel",
   "title": "CourtListener: Sengel v. IGT",
   "url": "https://www.courtlistener.com/opinion/2636967/sengel-v-igt/"
  },
  {
-  "n": 87,
+  "n": 132,
   "key": "slt-sun1998",
   "title": "Las Vegas Sun: When do slots malfunction? (1998)",
   "url": "https://lasvegassun.com/news/1998/oct/26/nevada-supreme-court-asked-to-define-when-slots-ma/"
  },
  {
-  "n": 88,
+  "n": 133,
   "key": "slt-sccg",
   "title": "SCCG Management: Jackpot disputes and the cases that define the rules (2026)",
   "url": "https://sccgmanagement.com/sccg-articles/2026/11/01/jackpot-disputes-how-casinos-refuse-payouts-and-cases-that-define-the-rules/"
  },
  {
-  "n": 89,
+  "n": 134,
   "key": "slt-drummond",
   "title": "Drummond Law Firm: Casino machine malfunctions in Las Vegas",
   "url": "https://www.drummondfirm.com/can-you-sue-a-for-casino-machine-malfunctions/"
  },
  {
-  "n": 90,
+  "n": 135,
   "key": "slt-glipat",
   "title": "US Patent 12,725,483, on testing labs and standards",
   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12725483"
  },
  {
-  "n": 91,
+  "n": 136,
   "key": "slt-japanpow",
   "title": "Japan Powered: Pachinko and Japan's casino fight",
   "url": "https://www.japanpowered.com/japan-culture/pachinko"
  },
  {
-  "n": 92,
+  "n": 137,
   "key": "slt-localside",
   "title": "Local Side Japan: Pachinko and the three-shop system",
   "url": "https://localsidejapan.com/pachinko-explained-three-shop-system-japan/"
  },
  {
-  "n": 93,
+  "n": 138,
   "key": "slt-jrituals",
   "title": "Japanese Rituals: Pachinko, history and police figures",
   "url": "https://japaneserituals.com/pachinko/"
  },
  {
-  "n": 94,
+  "n": 139,
   "key": "slt-fatpitch",
   "title": "The Fat Pitch: A study of pachinko",
   "url": "https://findvalue23.substack.com/p/study-pachinko"
  },
  {
-  "n": 95,
+  "n": 140,
   "key": "slt-hinomaru",
   "title": "Hinomaru One: Pachinko in Tokyo",
   "url": "https://hinomaru.one/tokyo-travel-guide/pachinko-tokyo"
  },
  {
-  "n": 96,
+  "n": 141,
   "key": "slt-sixty",
   "title": "Starts at 60: Australian gambling losses, 2024-25",
   "url": "https://startsat60.com/media/news/pokies-are-swallowing-2-million-an-hour-from-australians"
  },
  {
-  "n": 97,
+  "n": 142,
   "key": "slt-convers",
   "title": "The Conversation: How gambling took over Australia (2026)",
   "url": "https://theconversation.com/a-billion-dollar-empire-of-harm-how-gambling-took-over-australia-272343"
  },
  {
-  "n": 98,
+  "n": 143,
   "key": "slt-pokiesau",
   "title": "Pokies Australia: History of pokies and slots",
   "url": "https://www.pokiesaustralia.net.au/history-of-pokies/"
  },
  {
-  "n": 99,
+  "n": 144,
   "key": "slt-bycountry",
   "title": "Wikipedia: Slot machines by country",
   "url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
  },
  {
-  "n": 100,
+  "n": 145,
+  "key": "slt-mil",
+  "title": "Military.com: A ban on base slot machines proposed (2024)",
+  "url": "https://www.military.com/daily-news/2024/06/06/gambling-addiction-democratic-congressman-wants-ban-slot-machines-military-bases.html"
+ },
+ {
+  "n": 146,
+  "key": "slt-muck",
+  "title": "MuckRock: The money behind the military's gambling business (2026)",
+  "url": "https://www.muckrock.com/news/archives/2026/jun/24/how-to-dig-into-the-money-behind-the-us-militarys-gambling-business/"
+ },
+ {
+  "n": 147,
+  "key": "slt-wliw",
+  "title": "WLIW: Slots have had a contentious history in the military (2022)",
+  "url": "https://www.wliw.org/radio/news/u-s-military-run-slot-machines-earn-100-million-a-year-from-service-members-overseas/"
+ },
+ {
+  "n": 148,
+  "key": "slt-gpb",
+  "title": "GPB: What the Pentagon says the machines pay for (2022)",
+  "url": "https://www.gpb.org/news/2022/07/31/us-military-run-slot-machines-earn-100-million-year-service-members-overseas"
+ },
+ {
+  "n": 149,
+  "key": "slt-nprmil",
+  "title": "NPR: Military slot machines earn $100 million a year (2022)",
+  "url": "https://www.npr.org/2022/07/31/1110882487/dod-slot-machines-overseas-bases"
+ },
+ {
+  "n": 150,
   "key": "slt-ukgc",
   "title": "UK Gambling Commission: Online slots stake limit",
   "url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
  },
  {
-  "n": 101,
+  "n": 151,
   "key": "slt-beats",
   "title": "CasinoBeats: UK slot stakes after the limit (2026)",
   "url": "https://casinobeats.com/2026/02/06/uk-gamblers-wager-billions-more-on-slots-despite-new-stake-limit"
  },
  {
-  "n": 102,
+  "n": 152,
   "key": "slt-igaming",
   "title": "iGaming Expert: UK online slots, July to September 2025",
   "url": "https://igamingexpert.com/regions/europe/uk-online-slots-limits-ggy-q2/"
  },
  {
-  "n": 103,
+  "n": 153,
+  "key": "slt-fobt",
+  "title": "House of Commons Library: Fixed odds betting terminals",
+  "url": "https://commonslibrary.parliament.uk/research-briefings/sn06946/"
+ },
+ {
+  "n": 154,
+  "key": "slt-ukcat",
+  "title": "Slotmachines.uk: Stakes and prizes by category",
+  "url": "https://slotmachines.uk.com/questions/should-you-bet-max/"
+ },
+ {
+  "n": 155,
+  "key": "slt-ukpub",
+  "title": "Videoslotsgames: UK fruit machines explained",
+  "url": "https://videoslotsgames.com/guides/history-of-slot-machines/"
+ },
+ {
+  "n": 156,
+  "key": "slt-norpanel",
+  "title": "Lund: Gambling behavior when machines are banned, a natural experiment, with later citations",
+  "url": "https://www.researchgate.net/publication/24235458_Gambling_Behaviour_and_the_Prevalence_of_Gambling_Problems_in_Adult_EGM_Gamblers_when_EGMs_are_Banned_A_Natural_Experiment"
+ },
+ {
+  "n": 157,
+  "key": "slt-pmcnor",
+  "title": "Regulatory measures' effect on gambling participation: Experiences from Norway (2021)",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278013/"
+ },
+ {
+  "n": 158,
+  "key": "slt-engebo",
+  "title": "Engebo: From slot machines to gaming terminals (PDF)",
+  "url": "https://gamblingriskinformednovascotia.ca/wp-content/uploads/2024/06/Norway-Slots_Jonny_Engebo.pdf"
+ },
+ {
+  "n": 159,
+  "key": "slt-frontnor",
+  "title": "Frontiers in Psychiatry: The Norwegian study, full text",
+  "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2021.672471/xml"
+ },
+ {
+  "n": 160,
+  "key": "slt-aph",
+  "title": "Parliament of Australia: What lessons from Norway?",
+  "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22library/prspub/1242044%22"
+ },
+ {
+  "n": 161,
+  "key": "slt-snsus",
+  "title": "Engebo: Regulatory measures in Norway, slides (2023, PDF)",
+  "url": "https://www.snsus.org/wp-content/uploads/2023/06/Regulatory-Measures-Effect-on-Gambling-Participation-Experiences-from-Norway-Jonny-Engebo-SNSUS-31.05.2023.pdf"
+ },
+ {
+  "n": 162,
+  "key": "slt-abc2",
+  "title": "ABC News (Australia): Tasmania steps back from the player card (January 27, 2026)",
+  "url": "https://www.abc.net.au/news/2026-01-27/money-laundering-risk-in-tasmania-pokies-policy/106268878"
+ },
+ {
+  "n": 163,
+  "key": "slt-abc1",
+  "title": "ABC News (Australia): Tasmania's new pokies reforms (January 23, 2026)",
+  "url": "https://www.abc.net.au/news/2026-01-23/tasmania-to-introduce-new-gambling-reforms/106261384"
+ },
+ {
+  "n": 164,
   "key": "slt-ownstates",
   "title": "Wikipedia: Slot machine ownership regulations by state",
   "url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
  },
  {
-  "n": 104,
+  "n": 165,
   "key": "slt-ncpg",
   "title": "National Council on Problem Gambling: 1-800-MY-RESET toolkit (2026)",
   "url": "https://www.ncpgambling.org/wp-content/uploads/2026/04/1-800-MY-RESET-Regulators-Toolkit-as-of-April-2026.pdf"
  },
  {
-  "n": 105,
+  "n": 166,
   "key": "slt-ncpgfaq",
   "title": "National Council on Problem Gambling: Helpline FAQ",
   "url": "https://www.ncpgambling.org/helpline-stakeholder-faq"
  },
  {
-  "n": 106,
+  "n": 167,
   "key": "slt-focus",
   "title": "Focus Gaming News: The new national helpline number (2026)",
   "url": "https://focusgn.com/ncpg-launches-new-nationwide-national-problem-gambling-helpline-number-in-the-us"

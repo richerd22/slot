@@ -250,5 +250,53 @@
   "answer": 2,
   "why": "They feel different and cost the same.",
   "section": "maths"
+ },
+ {
+  "q": "What does a tiny bingo card on a slot machine mean?",
+  "options": [
+   "You've won a free game",
+   "The machine is legally playing bingo",
+   "It's out of order",
+   "It takes only coins"
+  ],
+  "answer": 1,
+  "why": "The reels show you how the bingo went.",
+  "section": "bingo"
+ },
+ {
+  "q": "How old was Elmer Sherwin when he won Megabucks the second time?",
+  "options": [
+   "52",
+   "67",
+   "76",
+   "92"
+  ],
+  "answer": 3,
+  "why": "His first win was in 1989, at 76.",
+  "section": "jackpot"
+ },
+ {
+  "q": "What did Norway do on July 1, 2007?",
+  "options": [
+   "Legalized casinos",
+   "Removed every slot machine",
+   "Banned lotteries",
+   "Lowered the jackpot"
+  ],
+  "answer": 1,
+  "why": "About a fifth as many came back later, and they know who you are.",
+  "section": "norway"
+ },
+ {
+  "q": "How did regulars react to a machine that kept more of their money?",
+  "options": [
+   "They left",
+   "They complained",
+   "They didn't notice",
+   "They played faster"
+  ],
+  "answer": 2,
+  "why": "The test ran for nine months.",
+  "section": "loose"
  }
 ]

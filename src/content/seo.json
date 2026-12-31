@@ -61,7 +61,17 @@
   "skill": "Are skill games slot machines? Gas station machines and the law",
   "airport": "Las Vegas airport slot machines: how much they make",
   "maths": "Slot volatility and hit frequency: how a slot game is designed",
-  "watch": "Slot influencers: why people watch, and who pays them"
+  "watch": "Slot influencers: why people watch, and who pays them",
+  "poker": "Video poker: how it's different from slots, and what it pays",
+  "bingo": "Class II slots: why there is a bingo card on the machine",
+  "card": "Player's cards: what casinos track, and the first slot club",
+  "lockup": "Slot jackpot taxes: the $2,000 rule, hand pays and losses",
+  "loose": "Loose slots: can players tell? What the research found",
+  "copy": "Dragon Link v. Dragon Train: the $127.5 million slot case",
+  "bar": "Slot machines in Illinois bars: how many, and what they pay",
+  "free": "Free slots apps and sweepstakes casinos: are they gambling?",
+  "norway": "Norway banned slot machines in 2007. Did it work?",
+  "base": "Slot machines on US military bases overseas"
  },
  "noticed": [
   [
@@ -159,6 +169,30 @@
   [
    "I watch a guy play slots online",
    "/watch/#how-do-slot-influencers-make-money"
+  ],
+  [
+   "There's a tiny bingo card in the corner",
+   "/bingo/#why-is-there-a-little-bingo-card-on-my-slot-machine"
+  ],
+  [
+   "It locked up and a man came with a form",
+   "/lockup/#why-does-a-slot-machine-lock-up-when-you-win"
+  ],
+  [
+   "The loose ones are by the door",
+   "/loose/#are-there-loose-slots-near-the-door"
+  ],
+  [
+   "The app is free but I keep paying",
+   "/free/#then-why-would-anyone-pay"
+  ],
+  [
+   "They keep asking for my card",
+   "/card/#what-does-a-player-s-card-track"
+  ],
+  [
+   "It asked me which cards to keep",
+   "/poker/#is-video-poker-different-from-a-slot-machine"
   ]
  ],
  "aliases": {
@@ -189,6 +223,17 @@
   "what-happened-when-the-120-days-ran-out": "pennsylvania october skill games illegal removed",
   "what-is-volatility-on-a-slot-machine": "variance high low loose tight",
   "how-do-slot-influencers-make-money": "youtube streamer brian christopher vegas matt sponsored",
-  "what-is-hit-frequency": "how often pays"
+  "what-is-hit-frequency": "how often pays",
+  "why-is-there-a-little-bingo-card-on-my-slot-machine": "class ii class 2 tribal indian casino",
+  "why-does-a-slot-machine-lock-up-when-you-win": "hand pay jackpot w-2g tax form irs 1200 2000",
+  "can-players-tell-which-slot-machines-are-loose": "loosest slots tight hot cold best machine",
+  "what-does-video-poker-pay-back": "jacks or better odds strategy 9/6",
+  "what-was-the-first-slot-club": "players club card loyalty comps free play",
+  "can-you-take-off-what-you-lost": "gambling losses deduct 90 percent tax",
+  "why-are-there-slot-machines-in-illinois-bars": "video gaming terminal vgt",
+  "what-is-a-sweepstakes-casino": "sweeps coins chumba dual currency",
+  "does-the-us-military-have-slot-machines": "army base armp",
+  "why-did-norway-ban-slot-machines": "removed multix",
+  "what-does-bar-mean-on-a-slot-machine": "bar symbol gum wrapper"
  }
 }

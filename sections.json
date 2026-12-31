@@ -64,13 +64,12 @@
  },
  {
   "n": 5,
-  "slug": "bandits",
-  "title": "The sledgehammer",
-  "short": "In the early 1930s the gangster Frank Costello had slot machines all over New York. A new mayor smashed some for the cameras, put more than 1,100 on a barge and pushed them into Long Island Sound.",
-  "url": "https://slot.cold.fyi/bandits/",
-  "words": 188,
+  "slug": "bingo",
+  "title": "Bingo in disguise",
+  "short": "In some American casinos the machine in front of you isn't legally a slot machine at all. It's playing bingo, very fast, against the people sitting near you. The reels are there to tell you how the bingo went.",
+  "url": "https://slot.cold.fyi/bingo/",
+  "words": 388,
   "sources": [
-   1,
    20,
    21,
    22
@@ -78,12 +77,13 @@
  },
  {
   "n": 6,
-  "slug": "inside",
-  "title": "Inside the box",
-  "short": "An old machine is three wheels, a spring and a set of brakes. The odds are printed on the wheels, and you could work them out with a pencil. That was its weakness, and the reason nobody makes them like that now.",
-  "url": "https://slot.cold.fyi/inside/",
-  "words": 265,
+  "slug": "bandits",
+  "title": "The sledgehammer",
+  "short": "In the early 1930s the gangster Frank Costello had slot machines all over New York. A new mayor smashed some for the cameras, put more than 1,100 on a barge and pushed them into Long Island Sound.",
+  "url": "https://slot.cold.fyi/bandits/",
+  "words": 188,
   "sources": [
+   1,
    23,
    24,
    25
@@ -91,6 +91,19 @@
  },
  {
   "n": 7,
+  "slug": "inside",
+  "title": "Inside the box",
+  "short": "An old machine is three wheels, a spring and a set of brakes. The odds are printed on the wheels, and you could work them out with a pencil. That was its weakness, and the reason nobody makes them like that now.",
+  "url": "https://slot.cold.fyi/inside/",
+  "words": 265,
+  "sources": [
+   26,
+   27,
+   28
+  ]
+ },
+ {
+  "n": 8,
   "slug": "chip",
   "title": "The chip decides",
   "short": "In a modern machine the reels are theater. A chip picks a random number the moment you press the button, and the reels are then told where to stop. The patent for this, granted in 1984, is the reason the prizes could get so big.",
@@ -98,49 +111,34 @@
   "words": 337,
   "sources": [
    1,
-   24,
-   25,
-   26,
-   27
+   27,
+   28,
+   29,
+   30
   ]
  },
  {
-  "n": 8,
+  "n": 9,
+  "slug": "poker",
+  "title": "The one where you have a say",
+  "short": "On a slot machine nothing you do matters after you press the button. Video poker is the exception. It deals you five cards, asks which ones you want to keep, and pays better to people who know the answer.",
+  "url": "https://slot.cold.fyi/poker/",
+  "words": 444,
+  "sources": [
+   31,
+   32,
+   33,
+   34
+  ]
+ },
+ {
+  "n": 10,
   "slug": "maths",
   "title": "Written by a mathematician",
   "short": "Before anybody draws a buffalo, somebody has decided how the game will feel. It's done in a spreadsheet, and the three numbers that matter most aren't on the machine.",
   "url": "https://slot.cold.fyi/maths/",
   "words": 353,
   "sources": [
-   28,
-   29,
-   30,
-   31,
-   32,
-   33
-  ]
- },
- {
-  "n": 9,
-  "slug": "nearly",
-  "title": "So close",
-  "short": "Two jackpot symbols, and the third one stops just above the line. It feels like almost winning. On a machine with virtual reels it happens more than the wheel suggests it should, and in 1989 Nevada had to decide how much of that was allowed.",
-  "url": "https://slot.cold.fyi/nearly/",
-  "words": 241,
-  "sources": [
-   26,
-   33
-  ]
- },
- {
-  "n": 10,
-  "slug": "sound",
-  "title": "The sound of winning",
-  "short": "A slot machine has around 400 sounds. When you lose everything, it goes quiet. That silence is part of the design too.",
-  "url": "https://slot.cold.fyi/sound/",
-  "words": 397,
-  "sources": [
-   34,
    35,
    36,
    37,
@@ -151,89 +149,89 @@
  },
  {
   "n": 11,
+  "slug": "copy",
+  "title": "Stolen math",
+  "short": "In January 2026 one slot machine company paid another $127.5 million over two games about dragons. The fight wasn't about the dragons. It was about the arithmetic underneath.",
+  "url": "https://slot.cold.fyi/copy/",
+  "words": 329,
+  "sources": [
+   41,
+   42,
+   43,
+   44
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "nearly",
+  "title": "So close",
+  "short": "Two jackpot symbols, and the third one stops just above the line. It feels like almost winning. On a machine with virtual reels it happens more than the wheel suggests it should, and in 1989 Nevada had to decide how much of that was allowed.",
+  "url": "https://slot.cold.fyi/nearly/",
+  "words": 241,
+  "sources": [
+   29,
+   40
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "sound",
+  "title": "The sound of winning",
+  "short": "A slot machine has around 400 sounds. When you lose everything, it goes quiet. That silence is part of the design too.",
+  "url": "https://slot.cold.fyi/sound/",
+  "words": 397,
+  "sources": [
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ]
+ },
+ {
+  "n": 14,
   "slug": "voice",
   "title": "The machine that shouts",
   "short": "For most of a century a slot machine rang a bell. In 1996 one of them called out its own name, in the voice of a studio audience, and people walked across the casino to see what it was.",
   "url": "https://slot.cold.fyi/voice/",
   "words": 342,
   "sources": [
-   41,
-   42,
-   43,
-   44,
-   45
+   52,
+   53,
+   54,
+   55,
+   56
   ]
  },
  {
-  "n": 12,
+  "n": 15,
   "slug": "watch",
   "title": "Watching someone else play",
   "short": "Millions of people watch videos of strangers playing slot machines. Some of the strangers are paid by casinos. The losing sessions exist, but they don't get the thumbnail.",
   "url": "https://slot.cold.fyi/watch/",
   "words": 357,
   "sources": [
-   46,
-   47,
-   48,
-   49,
-   50,
-   51,
-   52,
-   53
-  ]
- },
- {
-  "n": 13,
-  "slug": "coins",
-  "title": "The sound of coins, without the coins",
-  "short": "Slot machines stopped paying in coins around the year 2000. Players missed the noise, so the makers recorded it. For a while there were machines with a metal tray, nothing in it, and a speaker underneath playing falling money.",
-  "url": "https://slot.cold.fyi/coins/",
-  "words": 332,
-  "sources": [
-   54,
-   55,
-   56,
    57,
-   58
-  ]
- },
- {
-  "n": 14,
-  "slug": "ldw",
-  "title": "Losses that sound like wins",
-  "short": "On a machine with many lines, you can win on one and lose on the rest. You get back less than you bet, and the machine celebrates. Researchers call it a loss disguised as a win.",
-  "url": "https://slot.cold.fyi/ldw/",
-  "words": 224,
-  "sources": [
-   34,
-   35,
+   58,
    59,
-   60
-  ]
- },
- {
-  "n": 15,
-  "slug": "zone",
-  "title": "The zone",
-  "short": "The players who play the most often say they aren't trying to win. They're trying to keep going. An anthropologist who spent 15 years on the subject found that the chairs, the screens and the speed of the game are all built around that.",
-  "url": "https://slot.cold.fyi/zone/",
-  "words": 315,
-  "sources": [
+   60,
    61,
    62,
    63,
-   64,
-   65
+   64
   ]
  },
  {
   "n": 16,
-  "slug": "room",
-  "title": "The room",
-  "short": "No clocks, no windows, a low ceiling and a path that never quite goes straight. That was one man's theory of the casino, and for decades it was everybody's. Then another designer put in skylights and did better.",
-  "url": "https://slot.cold.fyi/room/",
-  "words": 316,
+  "slug": "free",
+  "title": "The free ones",
+  "short": "Millions of people play slot machines on their phones that can't pay out. The chips are free, until they run out. In 2018 an American court decided that a chip you can't cash might still be worth something, and it cost the owners $155 million.",
+  "url": "https://slot.cold.fyi/free/",
+  "words": 454,
   "sources": [
+   65,
    66,
    67,
    68,
@@ -246,134 +244,297 @@
  },
  {
   "n": 17,
+  "slug": "coins",
+  "title": "The sound of coins, without the coins",
+  "short": "Slot machines stopped paying in coins around the year 2000. Players missed the noise, so the makers recorded it. For a while there were machines with a metal tray, nothing in it, and a speaker underneath playing falling money.",
+  "url": "https://slot.cold.fyi/coins/",
+  "words": 332,
+  "sources": [
+   74,
+   75,
+   76,
+   77,
+   78
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "ldw",
+  "title": "Losses that sound like wins",
+  "short": "On a machine with many lines, you can win on one and lose on the rest. You get back less than you bet, and the machine celebrates. Researchers call it a loss disguised as a win.",
+  "url": "https://slot.cold.fyi/ldw/",
+  "words": 224,
+  "sources": [
+   45,
+   46,
+   79,
+   80
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "zone",
+  "title": "The zone",
+  "short": "The players who play the most often say they aren't trying to win. They're trying to keep going. An anthropologist who spent 15 years on the subject found that the chairs, the screens and the speed of the game are all built around that.",
+  "url": "https://slot.cold.fyi/zone/",
+  "words": 315,
+  "sources": [
+   81,
+   82,
+   83,
+   84,
+   85
+  ]
+ },
+ {
+  "n": 20,
+  "slug": "room",
+  "title": "The room",
+  "short": "No clocks, no windows, a low ceiling and a path that never quite goes straight. That was one man's theory of the casino, and for decades it was everybody's. Then another designer put in skylights and did better.",
+  "url": "https://slot.cold.fyi/room/",
+  "words": 316,
+  "sources": [
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93
+  ]
+ },
+ {
+  "n": 21,
+  "slug": "card",
+  "title": "The card on a string",
+  "short": "That plastic card doesn't change your odds. It keeps score. It started in Atlantic City in 1982, as a way of finding out which of the people at the slot machines were worth a free dinner.",
+  "url": "https://slot.cold.fyi/card/",
+  "words": 412,
+  "sources": [
+   94,
+   95,
+   96,
+   97,
+   98
+  ]
+ },
+ {
+  "n": 22,
   "slug": "airport",
   "title": "Gate C, with jackpots",
   "short": "You can play a slot machine between the security line and your flight in only two American cities: Las Vegas and Reno. In Las Vegas the machines have earned the airport more than a billion dollars.",
   "url": "https://slot.cold.fyi/airport/",
   "words": 211,
   "sources": [
-   74,
-   75,
-   76
+   99,
+   100,
+   101
   ]
  },
  {
-  "n": 18,
+  "n": 23,
+  "slug": "bar",
+  "title": "Fifty thousand of them, in the bar",
+  "short": "Illinois has about 50,000 slot machines that aren't in casinos. They're in pubs, truck stops and veterans' halls, six to a room, and they take more from players than all the state's casinos put together.",
+  "url": "https://slot.cold.fyi/bar/",
+  "words": 385,
+  "sources": [
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
+  ]
+ },
+ {
+  "n": 24,
   "slug": "odds",
   "title": "What it keeps",
   "short": "In Nevada, slot machines keep about 6.5 cents of every dollar bet, on average. That sounds small. It's taken out of every spin, and most people bet the same dollar many times.",
   "url": "https://slot.cold.fyi/odds/",
   "words": 348,
   "sources": [
-   27,
-   77,
-   78,
-   79
+   30,
+   108,
+   109,
+   110
   ]
  },
  {
-  "n": 19,
+  "n": 25,
+  "slug": "loose",
+  "title": "The loose one by the door",
+  "short": "Everyone knows where the good machines are. By the entrance, at the end of the row, near the buffet. Researchers put pairs of identical machines on a real casino floor for nine months, one greedier than the other, and the regulars never noticed.",
+  "url": "https://slot.cold.fyi/loose/",
+  "words": 445,
+  "sources": [
+   111,
+   112,
+   113,
+   114,
+   115,
+   116
+  ]
+ },
+ {
+  "n": 26,
   "slug": "jackpot",
   "title": "One in 50 million",
   "short": "The biggest slot jackpot ever paid was $39.7 million, in Las Vegas in 2003, to somebody who'd put in about $100. It came from a network of machines all feeding one prize. The odds against it are usually given as nearly 50 million to one.",
   "url": "https://slot.cold.fyi/jackpot/",
-  "words": 318,
+  "words": 407,
   "sources": [
-   80,
-   81,
-   82,
-   83,
-   84
+   117,
+   118,
+   119,
+   120,
+   121,
+   122
   ]
  },
  {
-  "n": 20,
+  "n": 27,
+  "slug": "lockup",
+  "title": "When the machine locks up",
+  "short": "Hit a big enough prize in America and the machine stops, plays its tune and won't do anything else until a person arrives. For 48 years \"big enough\" meant $1,200. Since January 1, 2026 it's been $2,000.",
+  "url": "https://slot.cold.fyi/lockup/",
+  "words": 421,
+  "sources": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129
+  ]
+ },
+ {
+  "n": 28,
   "slug": "void",
   "title": "Malfunction voids all pays",
   "short": "It's printed on almost every machine. If the screen says you've won millions and the computer inside says otherwise, the computer wins. Regulators investigate, courts have agreed, and what you're owed is your bet back.",
   "url": "https://slot.cold.fyi/void/",
   "words": 452,
   "sources": [
-   26,
-   79,
-   85,
-   86,
-   87,
-   88,
-   89,
-   90
+   29,
+   110,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
   ]
  },
  {
-  "n": 21,
+  "n": 29,
   "slug": "pachinko",
   "title": "Pachinko",
   "short": "Japan bans casino gambling almost everywhere, and has more than three million gambling machines. You win steel balls. You swap the balls for a prize at the counter, and sell the prize through a small window around the corner.",
   "url": "https://slot.cold.fyi/pachinko/",
   "words": 430,
   "sources": [
-   91,
-   92,
-   93,
-   94,
-   95
+   136,
+   137,
+   138,
+   139,
+   140
   ]
  },
  {
-  "n": 22,
+  "n": 30,
   "slug": "pokies",
   "title": "Pokies",
   "short": "In Australia the machines are called pokies, and in most of the country they aren't in casinos. They're in the pub. In a single year Australians lost A$17.4 billion on them, or about $2 million an hour.",
   "url": "https://slot.cold.fyi/pokies/",
   "words": 269,
   "sources": [
-   96,
-   97,
-   98,
-   99
+   141,
+   142,
+   143,
+   144
   ]
  },
  {
-  "n": 23,
+  "n": 31,
+  "slug": "base",
+  "title": "The ones on the base",
+  "short": "The United States military runs slot machines. There are more than 3,000 of them, all overseas, and they've earned about $100 million a year from the people who serve there.",
+  "url": "https://slot.cold.fyi/base/",
+  "words": 308,
+  "sources": [
+   145,
+   146,
+   147,
+   148,
+   149
+  ]
+ },
+ {
+  "n": 32,
   "slug": "limits",
   "title": "A cap on the spin",
   "short": "The same game on a phone never closes. In 2025 Great Britain put a legal limit on the online spin: £5, or £2 for the youngest adults.",
   "url": "https://slot.cold.fyi/limits/",
-  "words": 199,
+  "words": 313,
   "sources": [
-   65,
-   100,
-   101,
-   102
+   85,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155
   ]
  },
  {
-  "n": 24,
+  "n": 33,
+  "slug": "norway",
+  "title": "The country that switched them off",
+  "short": "On July 1, 2007, Norway took every slot machine out of every shop, gas station and café. Then it waited about 18 months, and put back about a fifth as many, of a different kind.",
+  "url": "https://slot.cold.fyi/norway/",
+  "words": 477,
+  "sources": [
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163
+  ]
+ },
+ {
+  "n": 34,
   "slug": "own",
   "title": "One in the basement",
   "short": "An old slot machine is a beautiful object, and in some places it's illegal to own one. In the United States it depends on your state and the machine's age.",
   "url": "https://slot.cold.fyi/own/",
   "words": 281,
   "sources": [
-   23,
-   103
+   26,
+   164
   ]
  },
  {
-  "n": 25,
+  "n": 35,
   "slug": "help",
   "title": "If it stops being fun",
   "short": "In the United States, call or text 1-800-MY-RESET, at any hour, free. It's for people who gamble and for the people around them.",
   "url": "https://slot.cold.fyi/help/",
   "words": 162,
   "sources": [
-   104,
-   105,
-   106
+   165,
+   166,
+   167
   ]
  },
  {
-  "n": 26,
+  "n": 36,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "There were machines that paid in gum and beer. \"The slot\" was the thing you put the coin in. And some of the first ones were short two cards.",
