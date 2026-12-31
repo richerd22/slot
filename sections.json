@@ -47,13 +47,19 @@
   "n": 4,
   "slug": "skill",
   "title": "The one at the gas station",
-  "short": "It looks like a slot machine, it sits by the coffee, and a sticker says it's a game of skill. American states have been arguing for a century about whether that's true. In June 2026 Pennsylvania's highest court said it wasn't.",
+  "short": "It looks like a slot machine, it sits by the coffee, and a sticker says it's a game of skill. American states have been arguing for a century about whether that's true. In June 2026 Pennsylvania's highest court said it wasn't, and by the middle of October about 70,000 machines were being switched off.",
   "url": "https://slot.cold.fyi/skill/",
-  "words": 299,
+  "words": 459,
   "sources": [
    11,
    12,
-   13
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
   ]
  },
  {
@@ -65,9 +71,9 @@
   "words": 188,
   "sources": [
    1,
-   14,
-   15,
-   16
+   20,
+   21,
+   22
   ]
  },
  {
@@ -78,9 +84,9 @@
   "url": "https://slot.cold.fyi/inside/",
   "words": 265,
   "sources": [
-   17,
-   18,
-   19
+   23,
+   24,
+   25
   ]
  },
  {
@@ -92,10 +98,10 @@
   "words": 337,
   "sources": [
    1,
-   18,
-   19,
-   20,
-   21
+   24,
+   25,
+   26,
+   27
   ]
  },
  {
@@ -106,8 +112,8 @@
   "url": "https://slot.cold.fyi/nearly/",
   "words": 241,
   "sources": [
-   20,
-   22
+   26,
+   28
   ]
  },
  {
@@ -118,13 +124,13 @@
   "url": "https://slot.cold.fyi/sound/",
   "words": 397,
   "sources": [
-   23,
-   24,
-   25,
-   26,
-   27,
-   28,
-   29
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
   ]
  },
  {
@@ -135,11 +141,11 @@
   "url": "https://slot.cold.fyi/voice/",
   "words": 342,
   "sources": [
-   30,
-   31,
-   32,
-   33,
-   34
+   36,
+   37,
+   38,
+   39,
+   40
   ]
  },
  {
@@ -150,11 +156,11 @@
   "url": "https://slot.cold.fyi/coins/",
   "words": 332,
   "sources": [
-   35,
-   36,
-   37,
-   38,
-   39
+   41,
+   42,
+   43,
+   44,
+   45
   ]
  },
  {
@@ -165,10 +171,10 @@
   "url": "https://slot.cold.fyi/ldw/",
   "words": 224,
   "sources": [
-   23,
-   24,
-   40,
-   41
+   29,
+   30,
+   46,
+   47
   ]
  },
  {
@@ -179,11 +185,11 @@
   "url": "https://slot.cold.fyi/zone/",
   "words": 315,
   "sources": [
-   42,
-   43,
-   44,
-   45,
-   46
+   48,
+   49,
+   50,
+   51,
+   52
   ]
  },
  {
@@ -194,14 +200,14 @@
   "url": "https://slot.cold.fyi/room/",
   "words": 316,
   "sources": [
-   47,
-   48,
-   49,
-   50,
-   51,
-   52,
    53,
-   54
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ]
  },
  {
@@ -212,9 +218,9 @@
   "url": "https://slot.cold.fyi/airport/",
   "words": 211,
   "sources": [
-   55,
-   56,
-   57
+   61,
+   62,
+   63
   ]
  },
  {
@@ -225,10 +231,10 @@
   "url": "https://slot.cold.fyi/odds/",
   "words": 348,
   "sources": [
-   21,
-   58,
-   59,
-   60
+   27,
+   64,
+   65,
+   66
   ]
  },
  {
@@ -239,11 +245,11 @@
   "url": "https://slot.cold.fyi/jackpot/",
   "words": 318,
   "sources": [
-   61,
-   62,
-   63,
-   64,
-   65
+   67,
+   68,
+   69,
+   70,
+   71
   ]
  },
  {
@@ -254,14 +260,14 @@
   "url": "https://slot.cold.fyi/void/",
   "words": 452,
   "sources": [
-   20,
-   60,
+   26,
    66,
-   67,
-   68,
-   69,
-   70,
-   71
+   72,
+   73,
+   74,
+   75,
+   76,
+   77
   ]
  },
  {
@@ -272,11 +278,11 @@
   "url": "https://slot.cold.fyi/pachinko/",
   "words": 430,
   "sources": [
-   72,
-   73,
-   74,
-   75,
-   76
+   78,
+   79,
+   80,
+   81,
+   82
   ]
  },
  {
@@ -287,10 +293,10 @@
   "url": "https://slot.cold.fyi/pokies/",
   "words": 269,
   "sources": [
-   77,
-   78,
-   79,
-   80
+   83,
+   84,
+   85,
+   86
   ]
  },
  {
@@ -301,10 +307,10 @@
   "url": "https://slot.cold.fyi/limits/",
   "words": 199,
   "sources": [
-   46,
-   81,
-   82,
-   83
+   52,
+   87,
+   88,
+   89
   ]
  },
  {
@@ -315,8 +321,8 @@
   "url": "https://slot.cold.fyi/own/",
   "words": 281,
   "sources": [
-   17,
-   84
+   23,
+   90
   ]
  },
  {
@@ -327,9 +333,9 @@
   "url": "https://slot.cold.fyi/help/",
   "words": 162,
   "sources": [
-   85,
-   86,
-   87
+   91,
+   92,
+   93
   ]
  },
  {
