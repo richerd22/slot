@@ -18,6 +18,12 @@
   "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
  },
  {
+  "term": "Hit frequency",
+  "definition": "How often a spin pays anything.",
+  "section": "maths",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
+ },
+ {
   "term": "Hold",
   "definition": "The share of all bets the casino keeps.",
   "section": "odds",
@@ -148,5 +154,11 @@
   "definition": "A longer reel held in memory, mapped to the stops you can see.",
   "section": "chip",
   "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Volatility",
+  "definition": "How unevenly a game pays. High means rarer, bigger prizes.",
+  "section": "maths",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
  }
 ]

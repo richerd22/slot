@@ -226,5 +226,29 @@
   "answer": 1,
   "why": "The vote was 4 to 2.",
   "section": "skill"
+ },
+ {
+  "q": "Which comes first when a slot game is made?",
+  "options": [
+   "The music",
+   "The math",
+   "The name",
+   "The buffalo"
+  ],
+  "answer": 1,
+  "why": "The art is built around the numbers.",
+  "section": "maths"
+ },
+ {
+  "q": "Two machines keep the same share. One is high volatility. Which is the better bet?",
+  "options": [
+   "The high one",
+   "The low one",
+   "Neither",
+   "The louder one"
+  ],
+  "answer": 2,
+  "why": "They feel different and cost the same.",
+  "section": "maths"
  }
 ]

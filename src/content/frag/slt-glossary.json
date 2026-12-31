@@ -148,5 +148,17 @@
   "definition": "A machine that plays like a slot with an added step, which its makers say makes it a game of skill.",
   "section": "skill",
   "source_url": "https://www.spotlightpa.org/news/2026/06/skill-games-illegal-pennsylvania-supreme-court-ruling-capitol/"
+ },
+ {
+  "term": "Volatility",
+  "definition": "How unevenly a game pays. High means rarer, bigger prizes.",
+  "section": "maths",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
+ },
+ {
+  "term": "Hit frequency",
+  "definition": "How often a spin pays anything.",
+  "section": "maths",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12536864"
  }
 ]

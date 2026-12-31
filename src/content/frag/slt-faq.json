@@ -88,5 +88,10 @@
   "q": "Which US airports have slot machines?",
   "a": "Two: Las Vegas and Reno.",
   "section": "airport"
+ },
+ {
+  "q": "What does volatility mean on a slot machine?",
+  "a": "How bumpy the ride is. A low volatility game pays small prizes often. A high volatility one pays rarely and bigger.",
+  "section": "maths"
  }
 ]
