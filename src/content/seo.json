@@ -1,0 +1,116 @@
+{
+ "title": "The Slot: how slot machines work, and what the noise is for",
+ "description": "An independent, cited guide to the slot machine: Charles Fey's Liberty Bell, why there's fruit on the reels, how the chip decides, near misses, losses that sound like wins, the key of C, and how much the machine keeps.",
+ "faq": [
+  {
+   "q": "How do slot machines work?",
+   "a": "A chip picks a random number when you press the button. That number decides the result. The reels then stop where they've been told to."
+  },
+  {
+   "q": "Who invented the slot machine?",
+   "a": "Charles Fey of San Francisco built the Liberty Bell, the three-reel machine the rest are based on, in the 1890s."
+  },
+  {
+   "q": "Why do slot machines have fruit symbols?",
+   "a": "They were a disguise. From 1910, machines claimed to be selling fruit-flavored gum."
+  },
+  {
+   "q": "What does BAR mean on a slot machine?",
+   "a": "It's said to be the label from a pack of Bell-Fruit gum. The evidence is thinner than the story."
+  },
+  {
+   "q": "Are slot machines all in the key of C?",
+   "a": "Not now. Older machines often were. Designers of current ones say it's untrue."
+  },
+  {
+   "q": "What is a loss disguised as a win?",
+   "a": "A spin that pays back less than you bet, but is celebrated with winning lights and sounds."
+  },
+  {
+   "q": "Is a slot machine ever due to pay?",
+   "a": "No. Every spin is independent of the last one."
+  },
+  {
+   "q": "How much do slot machines keep?",
+   "a": "In Nevada, about 6.5 cents of every dollar bet, on average."
+  }
+ ],
+ "titles": {
+  "bell": "Who invented the slot machine? Charles Fey's Liberty Bell",
+  "fruit": "Why slot machines have fruit, and what BAR means",
+  "bandits": "La Guardia, the sledgehammer and 1,155 slot machines",
+  "inside": "How a mechanical slot machine works",
+  "chip": "How modern slot machines work: chips and virtual reels",
+  "nearly": "Near misses on slot machines: real or programmed?",
+  "sound": "Why slot machines are so loud, and the key of C",
+  "ldw": "Losses disguised as wins, explained",
+  "odds": "How much do slot machines keep? Hold, payback and myths",
+  "limits": "The UK's £5 online slots limit, explained",
+  "help": "Problem gambling help: 1-800-MY-RESET",
+  "odd": "Why is it called a slot machine? And other odd facts"
+ },
+ "noticed": [
+  [
+   "It played a tune and I had less money",
+   "/ldw/#what-is-a-loss-disguised-as-a-win"
+  ],
+  [
+   "It went completely silent when I lost",
+   "/sound/#what-does-a-slot-machine-sound-like-when-you-lose"
+  ],
+  [
+   "Two sevens, and the third stopped just above",
+   "/nearly/#are-near-misses-on-slot-machines-real"
+  ],
+  [
+   "The whole floor hums the same note",
+   "/sound/#are-all-slot-machines-in-the-key-of-c"
+  ],
+  [
+   "Why cherries?",
+   "/fruit/#why-do-slot-machines-have-fruit-on-them"
+  ],
+  [
+   "Somebody left just before it hit",
+   "/odds/#is-a-machine-ever-due"
+  ],
+  [
+   "I pressed stop and it nearly lined up",
+   "/chip/#does-stopping-the-reels-yourself-change-anything"
+  ],
+  [
+   "What is BAR?",
+   "/fruit/#what-does-bar-mean-on-a-slot-machine"
+  ],
+  [
+   "It says it pays back 93 percent",
+   "/odds/#what-does-pays-back-93-percent-mean"
+  ],
+  [
+   "That photo of the mayor with a sledgehammer",
+   "/bandits/#why-did-mayor-la-guardia-destroy-slot-machines"
+  ],
+  [
+   "The site won't let me bet more than £5",
+   "/limits/#what-is-the-uk-s-online-slots-limit"
+  ],
+  [
+   "I need this to stop",
+   "/help/#what-is-the-problem-gambling-helpline-number"
+  ]
+ ],
+ "aliases": {
+  "are-all-slot-machines-in-the-key-of-c": "same key note music tuned c major",
+  "is-a-machine-ever-due": "hot cold overdue myth streak",
+  "how-does-a-modern-slot-machine-work": "rng random number generator chip rigged",
+  "what-is-the-problem-gambling-helpline-number": "help addiction hotline 1800 gambler quit",
+  "what-is-a-loss-disguised-as-a-win": "ldw win less than bet",
+  "how-much-do-slot-machines-pay-back": "rtp return to player payout percentage hold odds",
+  "are-near-misses-on-slot-machines-real": "near miss almost won",
+  "who-invented-the-slot-machine": "charles fey inventor history",
+  "why-are-slot-machines-so-noisy": "loud bells sounds",
+  "were-they-rigged": "cheat rigged fixed",
+  "what-is-a-virtual-reel": "virtual reel mapping telnaes",
+  "why-is-it-called-a-slot-machine": "name word origin"
+ }
+}

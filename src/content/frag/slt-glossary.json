@@ -1,0 +1,92 @@
+[
+ {
+  "term": "Reel",
+  "definition": "One of the spinning wheels, or a drawing of one.",
+  "section": "bell",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "Payline",
+  "definition": "The line the symbols have to land on.",
+  "section": "ldw",
+  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+ },
+ {
+  "term": "Fruit machine",
+  "definition": "The British name for a slot machine.",
+  "section": "fruit",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "BAR",
+  "definition": "A symbol said to come from a chewing gum label.",
+  "section": "fruit",
+  "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
+ },
+ {
+  "term": "One-armed bandit",
+  "definition": "Slang for a slot machine with a side handle.",
+  "section": "bandits",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "Hopper",
+  "definition": "The container of coins inside a machine that pays out wins.",
+  "section": "inside",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "term": "Random number generator",
+  "definition": "The chip that picks each result.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Virtual reel",
+  "definition": "A longer reel held in memory, mapped to the stops you can see.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Stop",
+  "definition": "A position where a reel can come to rest.",
+  "section": "chip",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "term": "Near miss",
+  "definition": "A loss that looks close to a win.",
+  "section": "nearly",
+  "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+ },
+ {
+  "term": "Loss disguised as a win",
+  "definition": "A spin that pays back less than the bet and is celebrated anyway.",
+  "section": "ldw",
+  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+ },
+ {
+  "term": "Hold",
+  "definition": "The share of all bets the casino keeps.",
+  "section": "odds",
+  "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
+ },
+ {
+  "term": "Handle",
+  "definition": "The total amount bet.",
+  "section": "odds",
+  "source_url": "https://gaming.library.unlv.edu/reports/nv_slot_hold.pdf"
+ },
+ {
+  "term": "Payback",
+  "definition": "The share of all bets returned to players over the long run.",
+  "section": "odds",
+  "source_url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
+ },
+ {
+  "term": "Stake",
+  "definition": "The amount bet on one spin.",
+  "section": "limits",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ }
+]

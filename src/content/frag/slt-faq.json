@@ -1,0 +1,52 @@
+[
+ {
+  "q": "How do slot machines work?",
+  "a": "A chip picks a random number when you press the button. That number decides the result. The reels then stop where they've been told to.",
+  "section": "chip"
+ },
+ {
+  "q": "Who invented the slot machine?",
+  "a": "Charles Fey of San Francisco built the Liberty Bell, the three-reel machine the rest are based on, in the 1890s.",
+  "section": "bell"
+ },
+ {
+  "q": "Why do slot machines have fruit symbols?",
+  "a": "They were a disguise. From 1910, machines claimed to be selling fruit-flavored gum.",
+  "section": "fruit"
+ },
+ {
+  "q": "What does BAR mean on a slot machine?",
+  "a": "It's said to be the label from a pack of Bell-Fruit gum. The evidence is thinner than the story.",
+  "section": "fruit"
+ },
+ {
+  "q": "Are slot machines all in the key of C?",
+  "a": "Not now. Older machines often were. Designers of current ones say it's untrue.",
+  "section": "sound"
+ },
+ {
+  "q": "What is a loss disguised as a win?",
+  "a": "A spin that pays back less than you bet, but is celebrated with winning lights and sounds.",
+  "section": "ldw"
+ },
+ {
+  "q": "Is a slot machine ever due to pay?",
+  "a": "No. Every spin is independent of the last one.",
+  "section": "odds"
+ },
+ {
+  "q": "How much do slot machines keep?",
+  "a": "In Nevada, about 6.5 cents of every dollar bet, on average.",
+  "section": "odds"
+ },
+ {
+  "q": "Are near misses programmed?",
+  "a": "Reels in memory can be mapped so that jackpot symbols often stop just off the line. Nevada allows that, but not picking a near miss to show on the payline.",
+  "section": "nearly"
+ },
+ {
+  "q": "What is the problem gambling helpline?",
+  "a": "In the United States, 1-800-MY-RESET, by call or text, free, day and night.",
+  "section": "help"
+ }
+]

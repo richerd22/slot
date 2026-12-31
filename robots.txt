@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slot.cold.fyi/sitemap.xml

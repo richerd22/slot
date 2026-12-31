@@ -1,0 +1,107 @@
+[
+ {
+  "date": "1899",
+  "label": "The Liberty Bell",
+  "detail": "Charles Fey's machine exists by now.",
+  "era": "Bells",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "date": "1905",
+  "label": "To Chicago",
+  "detail": "A Fey Liberty Bell turns up at Mills Novelty.",
+  "era": "Bells",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "date": "1907",
+  "label": "Mills",
+  "detail": "Mills sells its own Liberty Bell.",
+  "era": "Bells",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "date": "1910",
+  "label": "Fruit",
+  "detail": "Gum flavors replace the card suits.",
+  "era": "Bells",
+  "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
+ },
+ {
+  "date": "1928",
+  "label": "The jackpot",
+  "detail": "The first machines to have one.",
+  "era": "Bells",
+  "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
+ },
+ {
+  "date": "1934-10-13",
+  "label": "The barge",
+  "detail": "La Guardia dumps the machines in the Sound.",
+  "era": "Law",
+  "source_url": "https://laguardiawagnerarchives.blogspot.com/2013/10/fiorello-la-guardia-takes-sledge-hammer.html"
+ },
+ {
+  "date": "1963",
+  "label": "Money Honey",
+  "detail": "Bally adds motors and a hopper.",
+  "era": "Electric",
+  "source_url": "https://krdo.com/?p=1779619"
+ },
+ {
+  "date": "1976",
+  "label": "Video",
+  "detail": "The first reels on a screen, in Las Vegas.",
+  "era": "Electric",
+  "source_url": "https://krdo.com/?p=1779619"
+ },
+ {
+  "date": "1982-02-24",
+  "label": "The filing",
+  "detail": "Inge Telnaes applies for his patent.",
+  "era": "Computer",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "date": "1984-05-15",
+  "label": "Patent 4,448,419",
+  "detail": "Granted.",
+  "era": "Computer",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "date": "1989",
+  "label": "Near misses",
+  "detail": "Nevada rules on which ones are allowed.",
+  "era": "Computer",
+  "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+ },
+ {
+  "date": "2013",
+  "label": "Sound study",
+  "detail": "Waterloo measures what the noise does.",
+  "era": "Sound",
+  "source_url": "https://uwaterloo.ca/news/news/music-gamblers-ears"
+ },
+ {
+  "date": "2025-04-09",
+  "label": "£5",
+  "detail": "Great Britain caps online slots.",
+  "era": "Law",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "date": "2025-05-21",
+  "label": "£2",
+  "detail": "The lower cap for 18 to 24.",
+  "era": "Law",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "date": "2026-01-29",
+  "label": "1-800-MY-RESET",
+  "detail": "The US helpline announces a new number.",
+  "era": "Law",
+  "source_url": "https://cdcgaming.com/national-council-on-problem-gambling-introduces-1-800-my-reset-as-helpline-number/"
+ }
+]

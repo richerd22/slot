@@ -1,0 +1,79 @@
+# The Slot: how slot machines work, and what the noise is for
+
+> An independent, cited guide to the slot machine: Charles Fey's Liberty Bell, why there's fruit on the reels, how the chip decides, near misses, losses that sound like wins, the key of C, and how much the machine keeps.
+
+Independent cited field guide, 3,061 words, 33 sources, updated December 2026. Independent. Not affiliated with any casino, manufacturer, regulator or charity. General information, not advice. If gambling is a problem, call or text 1-800-MY-RESET in the US.
+
+## Sections
+- [Three bells](https://slot.cold.fyi/bell/): A mechanic named Charles Fey built the machine that all the others copy, in San Francisco in the 1890s. It had three reels, a handle and a bell for a jackpot symbol. The top prize was 50 cents.
+- [Why there's fruit](https://slot.cold.fyi/fruit/): Cherries, plums and lemons were a disguise. Where gambling was against the law, the machine claimed to be selling chewing gum, and the fruits were the flavors. The BAR is supposed to be the gum company's label.
+- [The sledgehammer](https://slot.cold.fyi/bandits/): In the early 1930s the gangster Frank Costello had slot machines all over New York. A new mayor smashed some for the cameras, put more than 1,100 on a barge and pushed them into Long Island Sound.
+- [Inside the box](https://slot.cold.fyi/inside/): An old machine is three wheels, a spring and a set of brakes. The odds are printed on the wheels, and you could work them out with a pencil. That was its weakness, and the reason nobody makes them like that now.
+- [The chip decides](https://slot.cold.fyi/chip/): In a modern machine the reels are theater. A chip picks a random number the moment you press the button, and the reels are then told where to stop. The patent for this, granted in 1984, is the reason the prizes could get so big.
+- [So close](https://slot.cold.fyi/nearly/): Two jackpot symbols, and the third one stops just above the line. It feels like almost winning. On a machine with virtual reels it happens more than the wheel suggests it should, and in 1989 Nevada had to decide how much of that was allowed.
+- [The sound of winning](https://slot.cold.fyi/sound/): A slot machine has around 400 sounds. When you lose everything, it goes quiet. That silence is part of the design too.
+- [Losses that sound like wins](https://slot.cold.fyi/ldw/): On a machine with many lines, you can win on one and lose on the rest. You get back less than you bet, and the machine celebrates. Researchers call it a loss disguised as a win.
+- [What it keeps](https://slot.cold.fyi/odds/): In Nevada, slot machines keep about 6.5 cents of every dollar bet, on average. That sounds small. It's taken out of every spin, and most people bet the same dollar many times.
+- [A cap on the spin](https://slot.cold.fyi/limits/): The same game on a phone never closes. In 2025 Great Britain put a legal limit on the online spin: £5, or £2 for the youngest adults.
+- [If it stops being fun](https://slot.cold.fyi/help/): In the United States, call or text 1-800-MY-RESET, at any hour, free. It's for people who gamble and for the people around them.
+- [The odd stuff](https://slot.cold.fyi/odd/): There were machines that paid in gum and beer. "The slot" was the thing you put the coin in. And some of the first ones were short two cards.
+
+## Tools and data
+- Slot machines that changed things, from the Liberty Bell to the phone: https://slot.cold.fyi/machines/ (data https://slot.cold.fyi/machines.json)
+- Slot machines in numbers: hold, payback, sounds and limits: https://slot.cold.fyi/numbers/ (data https://slot.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://slot.cold.fyi/finds.json
+- https://slot.cold.fyi/sections.json, https://slot.cold.fyi/sources.json, https://slot.cold.fyi/timeline.json
+- Everything on one page: https://slot.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://encore.cold.fyi/ - The Encore: why bands leave and come back
+- https://claw.cold.fyi/ - The Claw: how claw machines work
+- https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
+- https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

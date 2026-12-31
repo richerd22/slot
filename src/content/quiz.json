@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What was the top prize on the Liberty Bell?",
+  "options": [
+   "A nickel",
+   "50 cents",
+   "$5",
+   "A cigar"
+  ],
+  "answer": 1,
+  "why": "Three bells, paid in nickels.",
+  "section": "bell"
+ },
+ {
+  "q": "Why did fruit appear on the reels?",
+  "options": [
+   "It was cheap to print",
+   "The machine claimed to sell gum",
+   "Farmers paid for it",
+   "It showed up better"
+  ],
+  "answer": 1,
+  "why": "A disguise, from 1910.",
+  "section": "fruit"
+ },
+ {
+  "q": "Where did La Guardia put the slot machines?",
+  "options": [
+   "A museum",
+   "A furnace",
+   "Long Island Sound",
+   "New Jersey"
+  ],
+  "answer": 2,
+  "why": "1,155 of them, off a barge.",
+  "section": "bandits"
+ },
+ {
+  "q": "What decides the result on a modern machine?",
+  "options": [
+   "How hard you press",
+   "When the reels stop",
+   "A random number",
+   "The last result"
+  ],
+  "answer": 2,
+  "why": "The reels just show it.",
+  "section": "chip"
+ },
+ {
+  "q": "What is a virtual reel?",
+  "options": [
+   "A reel on a screen",
+   "A longer reel in memory",
+   "A broken reel",
+   "A practice reel"
+  ],
+  "answer": 1,
+  "why": "Its stops are mapped to the ones you see.",
+  "section": "chip"
+ },
+ {
+  "q": "You bet 20 credits and win 8. What happened?",
+  "options": [
+   "You won 8",
+   "You lost 12",
+   "You broke even",
+   "You won 28"
+  ],
+  "answer": 1,
+  "why": "A loss disguised as a win.",
+  "section": "ldw"
+ },
+ {
+  "q": "What does a machine play when you lose everything?",
+  "options": [
+   "A buzzer",
+   "A sad tune",
+   "Nothing",
+   "Applause"
+  ],
+  "answer": 2,
+  "why": "It goes quiet.",
+  "section": "sound"
+ },
+ {
+  "q": "About how much do Nevada's slots keep of each dollar bet?",
+  "options": [
+   "Half a cent",
+   "6.5 cents",
+   "25 cents",
+   "50 cents"
+  ],
+  "answer": 1,
+  "why": "On average, on every spin.",
+  "section": "odds"
+ },
+ {
+  "q": "A machine hasn't paid all day. Is it due?",
+  "options": [
+   "Yes",
+   "No",
+   "Only at midnight",
+   "Only on weekends"
+  ],
+  "answer": 1,
+  "why": "It has no memory.",
+  "section": "odds"
+ },
+ {
+  "q": "What is Great Britain's online limit for people 25 and up?",
+  "options": [
+   "£1",
+   "£5",
+   "£50",
+   "There isn't one"
+  ],
+  "answer": 1,
+  "why": "Since April 9, 2025.",
+  "section": "limits"
+ }
+]

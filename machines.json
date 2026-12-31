@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Poker machine by Sittman and Pitt",
+  "year": "1893",
+  "kind": "Mechanical",
+  "place": "Brooklyn",
+  "detail": "Five drums of playing cards. The bartender paid.",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "name": "Liberty Bell",
+  "year": "1899",
+  "kind": "Mechanical",
+  "place": "San Francisco",
+  "detail": "Charles Fey's three-reel machine. Top prize 50 cents.",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "name": "Mills Liberty Bell",
+  "year": "1907",
+  "kind": "Mechanical",
+  "place": "Chicago",
+  "detail": "Mills Novelty's version, after a Fey machine turned up at the company.",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "name": "Operator Bell",
+  "year": "1910",
+  "kind": "Mechanical",
+  "place": "Chicago",
+  "detail": "The one with fruit on the reels.",
+  "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
+ },
+ {
+  "name": "Money Honey",
+  "year": "1963",
+  "kind": "Electromechanical",
+  "place": "United States",
+  "detail": "Bally's machine with a hopper that paid out without an attendant.",
+  "source_url": "https://krdo.com/?p=1779619"
+ },
+ {
+  "name": "Fortune Coin video slot",
+  "year": "1976",
+  "kind": "Video",
+  "place": "Las Vegas",
+  "detail": "The first with reels on a screen, a modified Sony television.",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machine"
+ },
+ {
+  "name": "Virtual-reel machine",
+  "year": "1984",
+  "kind": "Computer",
+  "place": "Reno",
+  "detail": "Reels told where to stop by a random number and a longer reel in memory.",
+  "source_url": "https://uspto.report/patent/grant/4448419"
+ },
+ {
+  "name": "Online slots",
+  "year": "2025",
+  "kind": "Online",
+  "place": "Great Britain",
+  "detail": "Capped by law at £5 a spin, or £2 for ages 18 to 24.",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ }
+]
