@@ -32,6 +32,22 @@
   "source_url": "https://www.rickcrandall.net/wp-content/uploads/pdf/46%20Invention%20in%20San%20Francisco.pdf"
  },
  {
+  "name": "O.K. Gum Vender",
+  "year": "1912",
+  "kind": "Disguise",
+  "place": "Chicago",
+  "detail": "A stick of gum with every play, and a chance at tokens.",
+  "source_url": "https://porchdrinking.com/history-of-slot-machines-in-american-bars-and-saloons"
+ },
+ {
+  "name": "Pachinko",
+  "year": "1920s",
+  "kind": "Balls",
+  "place": "Japan",
+  "detail": "From a children's bagatelle game.",
+  "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
   "name": "Money Honey",
   "year": "1963",
   "kind": "Electromechanical",
@@ -56,11 +72,51 @@
   "source_url": "https://uspto.report/patent/grant/4448419"
  },
  {
+  "name": "Megabucks",
+  "year": "1986",
+  "kind": "Progressive",
+  "place": "Nevada",
+  "detail": "Many casinos, one jackpot, starting at $1 million.",
+  "source_url": "https://en.wikipedia.org/wiki/International_Game_Technology_(1975%E2%80%932015)"
+ },
+ {
+  "name": "Wheel of Fortune",
+  "year": "1996",
+  "kind": "Video and reel",
+  "place": "Las Vegas",
+  "detail": "The one that shouts. The start of the licensed slot.",
+  "source_url": "https://vegasinc.lasvegassun.com/business/2026/jun/08/innovative-wheel-of-fortune-slot-machine-continues/"
+ },
+ {
+  "name": "EZ Pay ticket machines",
+  "year": "2000",
+  "kind": "Ticket",
+  "place": "Las Vegas",
+  "detail": "Paid in paper, with recorded coins.",
+  "source_url": "https://lasvegassun.com/news/2001/jan/27/slot-machine-maker-taking-a-chance-with-cashless-s/"
+ },
+ {
+  "name": "Buffalo",
+  "year": "2006",
+  "kind": "Video",
+  "place": "Australia",
+  "detail": "Aristocrat's, with the bellow.",
+  "source_url": "https://bodog.com/casino/from-monopoly-to-buffalo-11-slot-machines-you-see-everywhere"
+ },
+ {
   "name": "Online slots",
   "year": "2025",
   "kind": "Online",
   "place": "Great Britain",
   "detail": "Capped by law at £5 a spin, or £2 for ages 18 to 24.",
   "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "name": "Pachislot",
+  "year": "Now",
+  "kind": "Tokens",
+  "place": "Japan",
+  "detail": "1.36 million of them at the end of 2024.",
+  "source_url": "https://japaneserituals.com/pachinko/"
  }
 ]

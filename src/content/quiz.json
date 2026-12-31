@@ -118,5 +118,89 @@
   "answer": 1,
   "why": "Since April 9, 2025.",
   "section": "limits"
+ },
+ {
+  "q": "Why do ticket machines sound like falling coins?",
+  "options": [
+   "The coins are inside",
+   "It's a recording",
+   "It's the printer",
+   "It's the next machine"
+  ],
+  "answer": 1,
+  "why": "Some hid speakers in the tray.",
+  "section": "coins"
+ },
+ {
+  "q": "What was the first famous slot to shout its name?",
+  "options": [
+   "Buffalo",
+   "Megabucks",
+   "Wheel of Fortune",
+   "Money Honey"
+  ],
+  "answer": 2,
+  "why": "In a studio audience's voice, from 1996.",
+  "section": "voice"
+ },
+ {
+  "q": "How much was the biggest slot jackpot?",
+  "options": [
+   "$3.9 million",
+   "$12.8 million",
+   "$39.7 million",
+   "$100 million"
+  ],
+  "answer": 2,
+  "why": "Las Vegas, 2003.",
+  "section": "jackpot"
+ },
+ {
+  "q": "The screen says you won millions. The computer says no. Who wins?",
+  "options": [
+   "You",
+   "The computer",
+   "The casino's lawyer",
+   "Nobody knows"
+  ],
+  "answer": 1,
+  "why": "Its record is the result.",
+  "section": "void"
+ },
+ {
+  "q": "What do you win at a pachinko parlor?",
+  "options": [
+   "Cash",
+   "A prize",
+   "Steel",
+   "Nothing"
+  ],
+  "answer": 1,
+  "why": "You sell it around the corner.",
+  "section": "pachinko"
+ },
+ {
+  "q": "Which Australian state keeps pokies out of pubs?",
+  "options": [
+   "Victoria",
+   "Queensland",
+   "New South Wales",
+   "Western Australia"
+  ],
+  "answer": 3,
+  "why": "Only Perth's casino has them.",
+  "section": "pokies"
+ },
+ {
+  "q": "What did the Johnson Act stop?",
+  "options": [
+   "Playing",
+   "Shipping machines",
+   "Fruit symbols",
+   "Jackpots"
+  ],
+  "answer": 1,
+  "why": "From 1951.",
+  "section": "golden"
  }
 ]

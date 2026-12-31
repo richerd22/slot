@@ -6,7 +6,7 @@
 
 So that everybody can hear somebody winning. Bells have announced payouts since the early 1900s, and the sounds of a win are still made to carry over the rest of the floor.[^slt-uw1][^slt-dixon1]
 
-A modern machine averages about 400 sound effects.[^slt-uw1]
+A modern machine averages about 400 sound effects.[^slt-uw1] Some of them [shout their own names](/voice/), and some imitate [coins that aren't there](/coins/).
 
 ### What does a slot machine sound like when you lose?
 

@@ -88,5 +88,59 @@
   "definition": "The amount bet on one spin.",
   "section": "limits",
   "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "term": "Progressive jackpot",
+  "definition": "A prize that grows with every bet until somebody wins it.",
+  "section": "jackpot",
+  "source_url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
+ },
+ {
+  "term": "Ticket-in, ticket-out",
+  "definition": "A system that pays in barcoded slips.",
+  "section": "coins",
+  "source_url": "https://en.wikipedia.org/wiki/Ticket-in,_ticket-out"
+ },
+ {
+  "term": "Time on device",
+  "definition": "The industry's phrase for how long somebody keeps playing.",
+  "section": "zone",
+  "source_url": "https://ncfamily.org/interview-natasha-dow-schull-ph-d/"
+ },
+ {
+  "term": "Machine zone",
+  "definition": "The trancelike state regular players describe.",
+  "section": "zone",
+  "source_url": "https://www.natashadowschull.org/addiction-by-design/"
+ },
+ {
+  "term": "Trade stimulator",
+  "definition": "A small countertop game that paid in goods.",
+  "section": "golden",
+  "source_url": "http://antiquewhs.com/Feature2006/feature-oct06.htm"
+ },
+ {
+  "term": "Pokie",
+  "definition": "The Australian name for a slot machine.",
+  "section": "pokies",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
+ },
+ {
+  "term": "Pachinko",
+  "definition": "A Japanese game of steel balls falling through pins.",
+  "section": "pachinko",
+  "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
+  "term": "Pachislot",
+  "definition": "The Japanese kind of slot machine.",
+  "section": "pachinko",
+  "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
+  "term": "Skill stop",
+  "definition": "A button to stop a reel, once used to argue that a slot was a game of skill.",
+  "section": "golden",
+  "source_url": "https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=1223&context=grrj"
  }
 ]

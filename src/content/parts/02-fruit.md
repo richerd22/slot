@@ -4,7 +4,9 @@
 
 ### Why do slot machines have fruit on them?
 
-To pass as a vending machine. In 1910 Mills added a gum vendor and changed the card symbols to fruit. Every nickel bought you a piece of gum and, incidentally, a spin. The gum was poor and most people left it.[^slt-cabinet]
+To pass as a vending machine. In 1910 Mills changed the card symbols to fruit, to go with gum. In the version Marshall Fey tells, every nickel bought a piece of gum and, incidentally, a spin. The gum was poor and most people left it.[^slt-cabinet]
+
+Other histories separate the two: the big-selling Operator Bell had the fruit and no gum at all, and the gum came on other models.[^slt-invtech][^slt-porch] Either way, by the time the disguise wore off, the lemon, orange, plum and cherry were the standard set.
 
 In Britain the name stayed. They're still called fruit machines.[^slt-lva]
 

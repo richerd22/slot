@@ -48,5 +48,35 @@
   "q": "What is the problem gambling helpline?",
   "a": "In the United States, 1-800-MY-RESET, by call or text, free, day and night.",
   "section": "help"
+ },
+ {
+  "q": "Why do slot machines make coin sounds?",
+  "a": "They're recordings. Machines stopped using coins around 2000 and the makers kept the noise.",
+  "section": "coins"
+ },
+ {
+  "q": "Why are there no clocks in casinos?",
+  "a": "It was a rule of one influential designer, Bill Friedman. Some newer casinos have daylight and open sightlines.",
+  "section": "room"
+ },
+ {
+  "q": "What is the biggest slot jackpot ever won?",
+  "a": "$39.7 million, on Megabucks in Las Vegas on March 21, 2003.",
+  "section": "jackpot"
+ },
+ {
+  "q": "What does malfunction voids all pays mean?",
+  "a": "If the display and the machine's own record disagree, the record counts and the win is void.",
+  "section": "void"
+ },
+ {
+  "q": "Is it legal to own a slot machine?",
+  "a": "In many US states, if it's old enough. The age limit varies.",
+  "section": "own"
+ },
+ {
+  "q": "Is pachinko gambling?",
+  "a": "In effect. Legally the parlor gives prizes, and a separate shop buys them.",
+  "section": "pachinko"
  }
 ]

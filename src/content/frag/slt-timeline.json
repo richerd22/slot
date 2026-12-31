@@ -28,6 +28,20 @@
   "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
  },
  {
+  "date": "1912",
+  "label": "Gum",
+  "detail": "The O.K. Gum Vender gives you a stick with every play.",
+  "era": "Bells",
+  "source_url": "https://porchdrinking.com/history-of-slot-machines-in-american-bars-and-saloons"
+ },
+ {
+  "date": "1920",
+  "label": "Corinth Game",
+  "detail": "The toy that became pachinko reaches Japan.",
+  "era": "World",
+  "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
   "date": "1928",
   "label": "The jackpot",
   "detail": "The first machines to have one.",
@@ -35,11 +49,39 @@
   "source_url": "https://cabinetmagazine.org/issues/19/fey.php"
  },
  {
+  "date": "1931",
+  "label": "Nevada",
+  "detail": "Gambling is legal again.",
+  "era": "Law",
+  "source_url": "https://oasis.library.unlv.edu/cgi/viewcontent.cgi?article=1223&context=grrj"
+ },
+ {
   "date": "1934-10-13",
   "label": "The barge",
   "detail": "La Guardia dumps the machines in the Sound.",
   "era": "Law",
   "source_url": "https://laguardiawagnerarchives.blogspot.com/2013/10/fiorello-la-guardia-takes-sledge-hammer.html"
+ },
+ {
+  "date": "1951-01",
+  "label": "The Johnson Act",
+  "detail": "No more shipping slots across state lines.",
+  "era": "Law",
+  "source_url": "https://www.inventionandtech.com/content/slots-1"
+ },
+ {
+  "date": "1953",
+  "label": "Aristocrat",
+  "detail": "Founded in Sydney.",
+  "era": "World",
+  "source_url": "https://www.pokiesaustralia.net.au/history-of-pokies/"
+ },
+ {
+  "date": "1956-09-19",
+  "label": "Pokies",
+  "detail": "Legal in New South Wales clubs.",
+  "era": "World",
+  "source_url": "https://startsat60.com/media/news/pokies-are-swallowing-2-million-an-hour-from-australians"
  },
  {
   "date": "1963",
@@ -70,11 +112,53 @@
   "source_url": "https://uspto.report/patent/grant/4448419"
  },
  {
+  "date": "1986",
+  "label": "Megabucks",
+  "detail": "Casinos linked to one jackpot.",
+  "era": "Computer",
+  "source_url": "https://cdcgaming.com/commentary/life-changing-money-with-just-one-pull/"
+ },
+ {
   "date": "1989",
   "label": "Near misses",
   "detail": "Nevada rules on which ones are allowed.",
   "era": "Computer",
   "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+ },
+ {
+  "date": "1996-12",
+  "label": "The chant",
+  "detail": "Wheel of Fortune goes on trial in Las Vegas.",
+  "era": "Sound",
+  "source_url": "https://vegasinc.lasvegassun.com/business/2026/jun/08/innovative-wheel-of-fortune-slot-machine-continues/"
+ },
+ {
+  "date": "2000-09",
+  "label": "Tickets",
+  "detail": "Nevada approves paper instead of coins.",
+  "era": "Computer",
+  "source_url": "https://en.wikipedia.org/wiki/Ticket-in,_ticket-out"
+ },
+ {
+  "date": "2001-01",
+  "label": "Fake coins",
+  "detail": "The ticket machines imitate the noise.",
+  "era": "Sound",
+  "source_url": "https://lasvegassun.com/news/2001/jan/27/slot-machine-maker-taking-a-chance-with-cashless-s/"
+ },
+ {
+  "date": "2003-03-21",
+  "label": "$39.7 million",
+  "detail": "The biggest slot jackpot.",
+  "era": "Computer",
+  "source_url": "https://igovegas.com/blog/10-biggest-las-vegas-jackpots"
+ },
+ {
+  "date": "2012",
+  "label": "The zone",
+  "detail": "Addiction by Design is published.",
+  "era": "Research",
+  "source_url": "https://www.natashadowschull.org/addiction-by-design/"
  },
  {
   "date": "2013",

@@ -2,23 +2,34 @@
 
 > An independent, cited guide to the slot machine: Charles Fey's Liberty Bell, why there's fruit on the reels, how the chip decides, near misses, losses that sound like wins, the key of C, and how much the machine keeps.
 
-Independent cited field guide, 3,061 words, 33 sources, updated December 2026. Independent. Not affiliated with any casino, manufacturer, regulator or charity. General information, not advice. If gambling is a problem, call or text 1-800-MY-RESET in the US.
+Independent cited field guide, 6,605 words, 81 sources, updated December 2026. Independent. Not affiliated with any casino, manufacturer, regulator or charity. General information, not advice. If gambling is a problem, call or text 1-800-MY-RESET in the US.
 
 ## Sections
 - [Three bells](https://slot.cold.fyi/bell/): A mechanic named Charles Fey built the machine that all the others copy, in San Francisco in the 1890s. It had three reels, a handle and a bell for a jackpot symbol. The top prize was 50 cents.
 - [Why there's fruit](https://slot.cold.fyi/fruit/): Cherries, plums and lemons were a disguise. Where gambling was against the law, the machine claimed to be selling chewing gum, and the fruits were the flavors. The BAR is supposed to be the gum company's label.
+- [A machine in every drugstore](https://slot.cold.fyi/golden/): Between the 1920s and 1950, slot machines were all over America, in hotels, gas stations and soda fountains, legal or not. One company in Chicago built most of the famous ones. Then in 1951 Congress made it a federal crime to ship them, and they nearly vanished outside Nevada.
 - [The sledgehammer](https://slot.cold.fyi/bandits/): In the early 1930s the gangster Frank Costello had slot machines all over New York. A new mayor smashed some for the cameras, put more than 1,100 on a barge and pushed them into Long Island Sound.
 - [Inside the box](https://slot.cold.fyi/inside/): An old machine is three wheels, a spring and a set of brakes. The odds are printed on the wheels, and you could work them out with a pencil. That was its weakness, and the reason nobody makes them like that now.
 - [The chip decides](https://slot.cold.fyi/chip/): In a modern machine the reels are theater. A chip picks a random number the moment you press the button, and the reels are then told where to stop. The patent for this, granted in 1984, is the reason the prizes could get so big.
 - [So close](https://slot.cold.fyi/nearly/): Two jackpot symbols, and the third one stops just above the line. It feels like almost winning. On a machine with virtual reels it happens more than the wheel suggests it should, and in 1989 Nevada had to decide how much of that was allowed.
 - [The sound of winning](https://slot.cold.fyi/sound/): A slot machine has around 400 sounds. When you lose everything, it goes quiet. That silence is part of the design too.
+- [The machine that shouts](https://slot.cold.fyi/voice/): For most of a century a slot machine rang a bell. In 1996 one of them called out its own name, in the voice of a studio audience, and people walked across the casino to see what it was.
+- [The sound of coins, without the coins](https://slot.cold.fyi/coins/): Slot machines stopped paying in coins around the year 2000. Players missed the noise, so the makers recorded it. For a while there were machines with a metal tray, nothing in it, and a speaker underneath playing falling money.
 - [Losses that sound like wins](https://slot.cold.fyi/ldw/): On a machine with many lines, you can win on one and lose on the rest. You get back less than you bet, and the machine celebrates. Researchers call it a loss disguised as a win.
+- [The zone](https://slot.cold.fyi/zone/): The players who play the most often say they aren't trying to win. They're trying to keep going. An anthropologist who spent 15 years on the subject found that the chairs, the screens and the speed of the game are all built around that.
+- [The room](https://slot.cold.fyi/room/): No clocks, no windows, a low ceiling and a path that never quite goes straight. That was one man's theory of the casino, and for decades it was everybody's. Then another designer put in skylights and did better.
 - [What it keeps](https://slot.cold.fyi/odds/): In Nevada, slot machines keep about 6.5 cents of every dollar bet, on average. That sounds small. It's taken out of every spin, and most people bet the same dollar many times.
+- [One in 50 million](https://slot.cold.fyi/jackpot/): The biggest slot jackpot ever paid was $39.7 million, in Las Vegas in 2003, to somebody who'd put in about $100. It came from a network of machines all feeding one prize. The odds against it are usually given as nearly 50 million to one.
+- [Malfunction voids all pays](https://slot.cold.fyi/void/): It's printed on almost every machine. If the screen says you've won millions and the computer inside says otherwise, the computer wins. Regulators investigate, courts have agreed, and what you're owed is your bet back.
+- [Pachinko](https://slot.cold.fyi/pachinko/): Japan bans casino gambling almost everywhere, and has more than three million gambling machines. You win steel balls. You swap the balls for a prize at the counter, and sell the prize through a small window around the corner.
+- [Pokies](https://slot.cold.fyi/pokies/): In Australia the machines are called pokies, and in most of the country they aren't in casinos. They're in the pub. In a single year Australians lost A$17.4 billion on them, or about $2 million an hour.
 - [A cap on the spin](https://slot.cold.fyi/limits/): The same game on a phone never closes. In 2025 Great Britain put a legal limit on the online spin: £5, or £2 for the youngest adults.
+- [One in the basement](https://slot.cold.fyi/own/): An old slot machine is a beautiful object, and in some places it's illegal to own one. In the United States it depends on your state and the machine's age.
 - [If it stops being fun](https://slot.cold.fyi/help/): In the United States, call or text 1-800-MY-RESET, at any hour, free. It's for people who gamble and for the people around them.
 - [The odd stuff](https://slot.cold.fyi/odd/): There were machines that paid in gum and beer. "The slot" was the thing you put the coin in. And some of the first ones were short two cards.
 
 ## Tools and data
+- Slot machine rules by place: payback, stakes, ownership and more: https://slot.cold.fyi/rules/ (data https://slot.cold.fyi/rules.json)
 - Slot machines that changed things, from the Liberty Bell to the phone: https://slot.cold.fyi/machines/ (data https://slot.cold.fyi/machines.json)
 - Slot machines in numbers: hold, payback, sounds and limits: https://slot.cold.fyi/numbers/ (data https://slot.cold.fyi/numbers.json)
 - Every passage with its heading, link and plain text: https://slot.cold.fyi/finds.json
@@ -28,6 +39,7 @@ Independent cited field guide, 3,061 words, 33 sources, updated December 2026. I
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
 - https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://claw.cold.fyi/ - The Claw: how claw machines work
 - https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work

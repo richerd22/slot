@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Nevada",
+  "year": "2026",
+  "kind": "Payback",
+  "place": "United States",
+  "detail": "Machines must be built to return at least 75 percent. No second decision after the result is picked.",
+  "source_url": "https://www.gaming.nv.gov/contentassets/d6342a488e944e6aa02337fa9d3c94e5/regulation-14-as-of-08-26.pdf"
+ },
+ {
+  "name": "Nevada: near misses",
+  "year": "1989",
+  "kind": "Design",
+  "place": "United States",
+  "detail": "No choosing a near miss to show on the payline. Reel mapping is allowed.",
+  "source_url": "https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+ },
+ {
+  "name": "Nevada: malfunctions",
+  "year": "Now",
+  "kind": "Disputes",
+  "place": "United States",
+  "detail": "A malfunction voids the play. The bet is refunded.",
+  "source_url": "https://www.casinocitytimes.com/larry-mak/article/slot-machine-malfunctions-49858"
+ },
+ {
+  "name": "Colorado",
+  "year": "Now",
+  "kind": "Payback",
+  "place": "United States",
+  "detail": "Between 80 and 100 percent, checked by an independent lab.",
+  "source_url": "https://sbg.colorado.gov/playing-in-a-casino-gaming"
+ },
+ {
+  "name": "Federal shipping law",
+  "year": "1951",
+  "kind": "Transport",
+  "place": "United States",
+  "detail": "No sending machines into places where they aren't legal.",
+  "source_url": "https://www.inventionandtech.com/content/slots-1"
+ },
+ {
+  "name": "Great Britain, online",
+  "year": "2025",
+  "kind": "Stakes",
+  "place": "Great Britain",
+  "detail": "£5 a spin at most, £2 for ages 18 to 24.",
+  "source_url": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance"
+ },
+ {
+  "name": "Great Britain, online tax",
+  "year": "2026",
+  "kind": "Tax",
+  "place": "Great Britain",
+  "detail": "The rate on online slots rises from 21 to 40 percent.",
+  "source_url": "https://casinobeats.com/2026/02/06/uk-gamblers-wager-billions-more-on-slots-despite-new-stake-limit"
+ },
+ {
+  "name": "New South Wales",
+  "year": "1956",
+  "kind": "Where",
+  "place": "Australia",
+  "detail": "Legal in registered clubs from September 19, 1956.",
+  "source_url": "https://startsat60.com/media/news/pokies-are-swallowing-2-million-an-hour-from-australians"
+ },
+ {
+  "name": "Queensland, pubs and clubs",
+  "year": "Now",
+  "kind": "Payback",
+  "place": "Australia",
+  "detail": "At least 85 percent.",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
+ },
+ {
+  "name": "Queensland, casinos",
+  "year": "Now",
+  "kind": "Payback",
+  "place": "Australia",
+  "detail": "At least 90 percent.",
+  "source_url": "https://en.wikipedia.org/wiki/Slot_machines_by_country"
+ },
+ {
+  "name": "Western Australia",
+  "year": "Now",
+  "kind": "Where",
+  "place": "Australia",
+  "detail": "Only in Perth's casino. None in pubs or clubs.",
+  "source_url": "https://www.pokiesaustralia.net.au/history-of-pokies/"
+ },
+ {
+  "name": "Japan",
+  "year": "Now",
+  "kind": "Prizes",
+  "place": "Japan",
+  "detail": "Parlors may give prizes, never cash.",
+  "source_url": "https://japaneserituals.com/pachinko/"
+ },
+ {
+  "name": "Owning one, California",
+  "year": "Now",
+  "kind": "Ownership",
+  "place": "United States",
+  "detail": "25 years or older.",
+  "source_url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
+ },
+ {
+  "name": "Owning one, Florida",
+  "year": "Now",
+  "kind": "Ownership",
+  "place": "United States",
+  "detail": "20 years or older.",
+  "source_url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
+ },
+ {
+  "name": "Owning one, Indiana",
+  "year": "Now",
+  "kind": "Ownership",
+  "place": "United States",
+  "detail": "40 years or older.",
+  "source_url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
+ },
+ {
+  "name": "Owning one, Alaska",
+  "year": "Now",
+  "kind": "Ownership",
+  "place": "United States",
+  "detail": "Any machine.",
+  "source_url": "https://en.wikipedia.org/wiki/United_States_slot_machine_ownership_regulations_by_state"
+ }
+]

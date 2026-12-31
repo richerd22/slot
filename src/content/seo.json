@@ -47,7 +47,17 @@
   "odds": "How much do slot machines keep? Hold, payback and myths",
   "limits": "The UK's £5 online slots limit, explained",
   "help": "Problem gambling help: 1-800-MY-RESET",
-  "odd": "Why is it called a slot machine? And other odd facts"
+  "odd": "Why is it called a slot machine? And other odd facts",
+  "golden": "Slot machines before Las Vegas, and the 1951 Johnson Act",
+  "voice": "Why slot machines shout: Wheel of Fortune and Buffalo",
+  "coins": "Fake coin sounds and the end of the coin slot machine",
+  "zone": "The machine zone: why people keep playing slots",
+  "room": "Casino design: no clocks, mazes and how loud it gets",
+  "jackpot": "Biggest slot jackpot ever won, and the Megabucks odds",
+  "void": "What \"malfunction voids all pays\" means",
+  "pachinko": "How pachinko works, and how it gets around the law",
+  "pokies": "Pokies: slot machines in Australia, explained",
+  "own": "Is it legal to own a slot machine? Rules by state"
  },
  "noticed": [
   [
@@ -97,6 +107,38 @@
   [
    "I need this to stop",
    "/help/#what-is-the-problem-gambling-helpline-number"
+  ],
+  [
+   "I heard coins and there weren't any",
+   "/coins/#do-slot-machines-play-fake-coin-sounds"
+  ],
+  [
+   "I couldn't find a clock",
+   "/room/#why-are-there-no-clocks-in-casinos"
+  ],
+  [
+   "It yelled BUFFALO",
+   "/voice/#why-do-slot-machines-call-out-their-own-name"
+  ],
+  [
+   "The little sign says malfunction voids all pays",
+   "/void/#what-does-malfunction-voids-all-pays-and-plays-mean"
+  ],
+  [
+   "A wall of steel balls in Tokyo",
+   "/pachinko/#what-is-pachinko"
+  ],
+  [
+   "There are slot machines in this pub",
+   "/pokies/#when-were-pokies-legalized"
+  ],
+  [
+   "My grandfather had one in the basement",
+   "/own/#is-it-legal-to-own-a-slot-machine"
+  ],
+  [
+   "I sat down for ten minutes and it was three hours",
+   "/zone/#what-is-the-machine-zone"
   ]
  ],
  "aliases": {
@@ -111,6 +153,16 @@
   "why-are-slot-machines-so-noisy": "loud bells sounds",
   "were-they-rigged": "cheat rigged fixed",
   "what-is-a-virtual-reel": "virtual reel mapping telnaes",
-  "why-is-it-called-a-slot-machine": "name word origin"
+  "why-is-it-called-a-slot-machine": "name word origin",
+  "what-is-the-biggest-slot-machine-jackpot-ever-won": "record biggest win largest megabucks",
+  "is-it-legal-to-own-a-slot-machine": "buy own home state antique legal",
+  "why-are-there-no-clocks-in-casinos": "no windows time design carpet",
+  "is-pachinko-gambling": "legal japan prize exchange",
+  "do-slot-machines-play-fake-coin-sounds": "coin noise recorded tray",
+  "how-much-do-australians-lose-on-pokies": "pokies losses australia",
+  "who-checks-that-slot-machines-are-fair": "tested lab rigged regulated gli",
+  "what-is-the-machine-zone": "addiction trance zone",
+  "how-loud-is-a-casino-floor": "decibels noise loud hearing",
+  "why-is-pachinko-so-loud": "noise"
  }
 }

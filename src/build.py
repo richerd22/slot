@@ -8,9 +8,9 @@ Inputs (R = the report folder):
   R/parts/NN-slug.md     one section each, starting "## Title"; footnotes as [^key]
   R/frag/*-sources.tsv   key <TAB> Publisher: Title <TAB> URL
   R/frag/*-glossary.json, *-timeline.json, *-faq.json, *-resources.json
-  R/frag/*-machines.json, *-numbers.json (see DATASETS for fields)
+  R/frag/*-rules.json, *-machines.json, *-numbers.json (see DATASETS for fields)
   R/quiz.json, R/seo.json, R/gaps.json, R/corrections.json (optional)
-Outputs: hub, one page per section, /all/, /machines/, /numbers/, /glossary/, /sources/, /corrections/, 404,
+Outputs: hub, one page per section, /all/, /rules/, /machines/, /numbers/, /glossary/, /sources/, /corrections/, 404,
 sitemap.xml, robots.txt, llms.txt, CNAME, favicon, and JSON copies of every dataset (AX).
 """
 import glob, html, json, math, os, re, sys, datetime
@@ -64,6 +64,10 @@ glossary = sorted({g["term"].lower(): g for g in jl("*-glossary.json")}.values()
 timeline = sorted(jl("*-timeline.json"), key=lambda t: str(t.get("date", "")))
 resources = jl("*-resources.json")
 DATASETS = [
+    {"key": "rules", "glob": "*-rules.json", "slug": "rules", "title": "Slot machine rules by place: payback, stakes, ownership and more",
+     "desc": "{n} rules about slot machines in the United States, Great Britain, Australia and Japan, each with its source.",
+     "kick": "Posted", "head": "{n} rules", "note": "Laws change. Check the source before you rely on one.", "chip": "kind",
+     "name": "name", "sub": ["year", "place"], "cols": [("From", "year"), ("Country", "place"), ("The rule", "detail")], "ph": "Nevada, payback, ownership...", "more": ("odds", "what it keeps")},
     {"key": "machines", "glob": "*-machines.json", "slug": "machines", "title": "Slot machines that changed things, from the Liberty Bell to the phone",
      "desc": "{n} machines, from a Brooklyn poker machine to the online spin, each with its source.",
      "kick": "On the floor", "head": "{n} machines", "note": "In date order. No ranking.", "chip": "kind",
@@ -73,7 +77,7 @@ DATASETS = [
      "kick": "The count", "head": "{n} numbers", "note": "Historic money is in the currency of the time.", "chip": "kind",
      "name": "name", "sub": ["year"], "cols": [("Subject", "kind"), ("Figure", "figure"), ("Notes", "detail")], "ph": "hold, sounds, limit...", "more": ("odds", "what it keeps")},
 ]
-LABELS = {"machines": "machines", "numbers": "numbers"}
+LABELS = {"rules": "rules", "machines": "machines", "numbers": "numbers"}
 for d in DATASETS:
     d["rows"] = jl(d["glob"])
 PARTS = {}
@@ -208,7 +212,7 @@ def m_dataset(d):
         cells = "".join(f'<td>{status(r.get(c, "")) if c == "status" else cell(r.get(c, ""))}{srcu(r.get("source_url")) if i == len(d["cols"]) - 1 else ""}</td>' for i, (_, c) in enumerate(d["cols"]))
         body += f'<tr data-k="{E(r.get(d["chip"], "")) if d["chip"] else ""}" data-s="{E(srch)}"><td class="nm">{E(r.get(d["name"], ""))}' + (f'<br><span class="ex">{sub}</span>{srcu(r.get("origin_url")).replace(">source<", ">origin<")}' if sub else "") + f"</td>{cells}</tr>"
     head_cols = [d["head"].split(" ", 1)[1].capitalize().split(" ")[0]] if False else [""]
-    first = {"machines": "Machine", "numbers": "Number"}[d["key"]]
+    first = {"rules": "Rule", "machines": "Machine", "numbers": "Number"}[d["key"]]
     return mod(d["kick"], d["head"].format(n=len(rows)), d["note"], _tbl(d["key"][:2], [first] + [h for h, _ in d["cols"]], body, True, d["ph"], "k" if chips else None, chips), d["key"])
 
 
@@ -299,7 +303,7 @@ STAMP = datetime.date.fromisoformat(os.environ.get("SLOT_UPDATED", PUBLISHED))
 UPDATED = STAMP.strftime("%B %Y")
 
 
-DB_PADS = [(d["slug"], d["key"], {"machines": "Machines by name", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
+DB_PADS = [(d["slug"], d["key"], {"rules": "Rules by place", "machines": "Machines by name", "numbers": "The numbers"}[d["key"]]) for d in DATASETS] + [("glossary", "Terms", "Glossary"), ("all", "All", "Everything on one page")]
 
 def hero():
     """The hub's instrument is a slot machine with an honest mode; see app.js."""
@@ -418,7 +422,7 @@ def hub():
           '<ol id="fo" hidden></ol><p id="fs" role="status" class="sr"></p><ul id="fn">' + "".join(f'<li><a href="{u_}">{E(t_)}</a></li>' for t_, u_ in seo["noticed"]) + "</ul></section>")
     body = f"""<main id="main" class="hub">
 <section class="hero"><div class="hero-in"><div class="hero-t"><p class="kicker">cold.fyi deep dive No. {NO} · an independent guide</p><h1 class="title" aria-label="The Slot"><span class="th" aria-hidden="true">The</span><span class="reels" aria-hidden="true"><i><b>S</b></i><i><b>L</b></i><i><b>O</b></i><i><b>T</b></i></span></h1>
-<p class="dek">Bet 20, win 8, and hear a fanfare. How a slot machine works: the cast-iron box it came from, the chip that decides, and why the noisiest thing in the room goes silent when you lose.</p>{stats}
+<p class="dek">Bet 20, win 8, and hear a fanfare. How a slot machine works: the cast-iron box it came from, the chip that decides, the recorded coins, pachinko, pokies, and why the noisiest thing in the room goes silent when you lose.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start reading</a><a href="/chip/">How it works</a><a href="/sound/">The sound</a><a href="/odds/">What it keeps</a><a href="/help/">Get help</a></div></div>
 <div class="sm"><canvas id="sm-c" width="480" height="250" role="img" aria-label="Three reels with cherries, plums, bells, sevens and bars"></canvas><div class="sm-b"><button type="button" id="sm-g">Bet 20</button><button type="button" id="sm-m">100 spins at once</button></div><label><input type="checkbox" id="sm-t"> Tell the truth</label><p id="sm-o" role="status">Pretend credits. This one pays back about 88 percent.</p><dl><div><dt>Times it celebrated</dt><dd id="sm-1">0</dd></div><div><dt>Times you came out ahead</dt><dd id="sm-2">0</dd></div><div><dt>Credits so far</dt><dd id="sm-3">0</dd></div></dl></div></div></section>
 {ph}

@@ -14,6 +14,10 @@ Yes, when money was illegal. On the early poker machines a pair of kings might g
 
 Some of the first ones. The early poker machines commonly had two cards left out, the ten of spades and the jack of hearts, which made a royal flush far less likely.[^slt-wslot]
 
-### Do people collect them?
+### Can you own one?
 
-Yes. San Francisco's airport museum has shown a gallery of early ones.[^slt-sfo] Laws on owning one at home vary from place to place, so check before you buy.
+[Sometimes](/own/#is-it-legal-to-own-a-slot-machine).
+
+### Is a casino job dangerous for your ears?
+
+It can be loud enough to matter. See [how loud a floor gets](/room/#how-loud-is-a-casino-floor).

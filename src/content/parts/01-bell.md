@@ -18,4 +18,4 @@ Three Liberty Bells in a row paid 50 cents, in nickels.[^slt-wslot]
 
 ### How did one machine become an industry?
 
-Somebody took one to Chicago. In 1905 a Fey Liberty Bell turned up at the Mills Novelty Company, and before long Mills had a Liberty Bell of its own.[^slt-crandall] The same company later built [jukeboxes and the film jukebox](https://jukebox.cold.fyi/pictures/).
+Somebody took one to Chicago. In 1905 a Fey Liberty Bell turned up at the Mills Novelty Company, and by 1906 or 1907 Mills had a Liberty Bell of its own.[^slt-crandall][^slt-invtech] The same company later built [jukeboxes and the film jukebox](https://jukebox.cold.fyi/pictures/).
